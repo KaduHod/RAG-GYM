@@ -1,0 +1,2652 @@
+[
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Levantador da Escápula",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Excêntrica",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Pronação"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Excêntrica",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Pronação"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Excêntrica",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Supinador",
+		"m_group" : "Antebraço",
+		"moviment" : "Pronação"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Concêntrico",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Supinação"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Concêntrico",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Supinação"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 84,
+		"name" : "Rosca Martelo",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando um peso, mantendo os cotovelos próximos ao corpo e o tronco estável. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como rosca Scott e rosca inclinada.",
+		"role" : "Concêntrico",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Supinador",
+		"m_group" : "Antebraço",
+		"moviment" : "Supinação"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Multífido",
+		"m_group" : "Core",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Excêntrica",
+		"joint" : "Joelho",
+		"m_portion" : "Reto Femoral",
+		"m_group" : "Quadríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Excêntrica",
+		"joint" : "Tornozelo",
+		"m_portion" : "Gastrocnêmio",
+		"m_group" : "Panturrilha",
+		"moviment" : "Dorsiflexão"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Excêntrica",
+		"joint" : "Quadril",
+		"m_portion" : "Iliopsoas",
+		"m_group" : "Quadril",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Concêntrico",
+		"joint" : "Joelho",
+		"m_portion" : "Reto Femoral",
+		"m_group" : "Quadríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Concêntrico",
+		"joint" : "Tornozelo",
+		"m_portion" : "Gastrocnêmio",
+		"m_group" : "Panturrilha",
+		"moviment" : "Flexão Plantar"
+	},
+	{
+		"id" : 85,
+		"name" : "Leg Press",
+		"description" : "O leg press é um exercício multiarticular que trabalha principalmente quadríceps, posteriores de coxa, glúteos e panturrilhas. Consiste em empurrar uma plataforma com os pés, utilizando uma máquina específica. A posição dos pés pode variar para enfatizar diferentes grupos musculares. Também pode ser realizado unilateralmente, ajudando a corrigir desequilíbrios de força entre as pernas.",
+		"role" : "Concêntrico",
+		"joint" : "Quadril",
+		"m_portion" : "Iliopsoas",
+		"m_group" : "Quadril",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 86,
+		"name" : "Elevação de Panturrilhas",
+		"description" : "A elevação de panturrilhas trabalha principalmente os músculos gastrocnêmio e sóleo, responsáveis pela extensão dos tornozelos. Pode ser realizada em pé, com os joelhos estendidos, enfatizando o gastrocnêmio, ou sentado, com os joelhos flexionados, dando maior ênfase ao sóleo. O exercício pode ser feito com o peso corporal ou com cargas adicionais, utilizando halteres, barras ou máquinas.",
+		"role" : "Excêntrica",
+		"joint" : "Tornozelo",
+		"m_portion" : "Gastrocnêmio",
+		"m_group" : "Panturrilha",
+		"moviment" : "Dorsiflexão"
+	},
+	{
+		"id" : 86,
+		"name" : "Elevação de Panturrilhas",
+		"description" : "A elevação de panturrilhas trabalha principalmente os músculos gastrocnêmio e sóleo, responsáveis pela extensão dos tornozelos. Pode ser realizada em pé, com os joelhos estendidos, enfatizando o gastrocnêmio, ou sentado, com os joelhos flexionados, dando maior ênfase ao sóleo. O exercício pode ser feito com o peso corporal ou com cargas adicionais, utilizando halteres, barras ou máquinas.",
+		"role" : "Excêntrica",
+		"joint" : "Tornozelo",
+		"m_portion" : "Sóleo",
+		"m_group" : "Panturrilha",
+		"moviment" : "Dorsiflexão"
+	},
+	{
+		"id" : 86,
+		"name" : "Elevação de Panturrilhas",
+		"description" : "A elevação de panturrilhas trabalha principalmente os músculos gastrocnêmio e sóleo, responsáveis pela extensão dos tornozelos. Pode ser realizada em pé, com os joelhos estendidos, enfatizando o gastrocnêmio, ou sentado, com os joelhos flexionados, dando maior ênfase ao sóleo. O exercício pode ser feito com o peso corporal ou com cargas adicionais, utilizando halteres, barras ou máquinas.",
+		"role" : "Concêntrico",
+		"joint" : "Tornozelo",
+		"m_portion" : "Gastrocnêmio",
+		"m_group" : "Panturrilha",
+		"moviment" : "Flexão Plantar"
+	},
+	{
+		"id" : 86,
+		"name" : "Elevação de Panturrilhas",
+		"description" : "A elevação de panturrilhas trabalha principalmente os músculos gastrocnêmio e sóleo, responsáveis pela extensão dos tornozelos. Pode ser realizada em pé, com os joelhos estendidos, enfatizando o gastrocnêmio, ou sentado, com os joelhos flexionados, dando maior ênfase ao sóleo. O exercício pode ser feito com o peso corporal ou com cargas adicionais, utilizando halteres, barras ou máquinas.",
+		"role" : "Concêntrico",
+		"joint" : "Tornozelo",
+		"m_portion" : "Sóleo",
+		"m_group" : "Panturrilha",
+		"moviment" : "Flexão Plantar"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Superior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Infraespinhal",
+		"m_group" : "Costas",
+		"moviment" : "Rotação Medial (Rotação Interna)"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Superior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 87,
+		"name" : "Desenvolvimento Arnold",
+		"description" : "O desenvolvimento de ombros é um exercício que trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar um peso acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o desenvolvimento unilateral e o push press, que utiliza o impulso das pernas.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Infraespinhal",
+		"m_group" : "Costas",
+		"moviment" : "Rotação Lateral (Rotação Externa)"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Menor",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Maior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Levantador da Escápula",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Multífido",
+		"m_group" : "Core",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Internos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Externos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Joelho",
+		"m_portion" : "Vasto Lateral",
+		"m_group" : "Quadríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Joelho",
+		"m_portion" : "Vasto Medial",
+		"m_group" : "Quadríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Joelho",
+		"m_portion" : "Vasto Intermédio",
+		"m_group" : "Quadríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Joelho",
+		"m_portion" : "Reto Femoral",
+		"m_group" : "Quadríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Tornozelo",
+		"m_portion" : "Gastrocnêmio",
+		"m_group" : "Panturrilha",
+		"moviment" : "Flexão Plantar"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Estabilizador",
+		"joint" : "Tornozelo",
+		"m_portion" : "Sóleo",
+		"m_group" : "Panturrilha",
+		"moviment" : "Flexão Plantar"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Superior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Medial",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Lateral",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Superior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Medial",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 88,
+		"name" : "Supino Reto",
+		"description" : "O supino é um exercício que trabalha principalmente os músculos peitoral maior, deltoide anterior e tríceps. Consiste em empurrar uma carga para cima enquanto se está deitado em um banco, utilizando barra ou halteres. É um dos principais exercícios para desenvolver força e massa muscular na parte superior do corpo, sendo também um dos movimentos fundamentais do powerlifting.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Lateral",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Supraespinhal",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Horizontal)"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Infraespinhal",
+		"m_group" : "Costas",
+		"moviment" : "Rotação Medial (Rotação Interna)"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Redondo Menor",
+		"m_group" : "Costas",
+		"moviment" : "Rotação Lateral (Rotação Externa)"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Subescapular",
+		"m_group" : "Costas",
+		"moviment" : "Rotação Medial (Rotação Interna)"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Estabilizador",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Excêntrica",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Depressão"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Subescapular",
+		"m_group" : "Costas",
+		"moviment" : "Rotação Lateral (Rotação Externa)"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Concêntrico",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 89,
+		"name" : "Remada Alta",
+		"description" : "A remada alta é um exercício que trabalha principalmente trapézio, deltoides e bíceps. Consiste em elevar uma carga em direção à altura das clavículas, utilizando uma pegada pronada. Pode ser realizada com barra, halteres, kettlebells ou polia. A pegada mais fechada enfatiza o trapézio, enquanto a mais aberta recruta mais os deltoides. O movimento pode causar desconforto ou agravar problemas de impacto nos ombros, por isso deve ser executado com cuidado.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Subescapular",
+		"m_group" : "Costas",
+		"moviment" : "Rotação Medial (Rotação Interna)"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Menor",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Maior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Levantador da Escápula",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Excêntrica",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Supinador",
+		"m_group" : "Antebraço",
+		"moviment" : "Pronação"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 90,
+		"name" : "Rosca Direta com Barra",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga, mantendo o tronco ereto e os cotovelos estáveis. A pegada com as palmas das mãos voltadas para cima aumenta a ativação do bíceps. Pode ser realizada com halteres ou barra, além de variações como a rosca Scott.",
+		"role" : "Concêntrico",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Supinador",
+		"m_group" : "Antebraço",
+		"moviment" : "Supinação"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Internos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Externos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Superior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Excêntrica",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Depressão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Superior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Concêntrico",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 91,
+		"name" : "Desenvolvimento Militar",
+		"description" : "O desenvolvimento de ombros trabalha principalmente a porção anterior dos deltoides, além de envolver tríceps e músculos estabilizadores. Consiste em empurrar uma carga acima da cabeça, partindo da altura dos ombros. Pode ser realizado em pé ou sentado, utilizando barra, halteres ou kettlebells. Variações incluem o push press, que utiliza o impulso das pernas, e o desenvolvimento unilateral.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Menor",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Maior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Levantador da Escápula",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Supinador",
+		"m_group" : "Antebraço",
+		"moviment" : "Pronação"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 92,
+		"name" : "Rosca Direta com Halteres",
+		"description" : "A rosca bíceps é um exercício que fortalece os músculos bíceps braquial, braquial e braquiorradial por meio da flexão dos cotovelos. A pegada com as palmas das mãos voltadas para cima enfatiza o bíceps. Durante a execução, mantenha o tronco ereto e os cotovelos estáveis, realizando o movimento de forma controlada. Pode ser feita com halteres ou barra, utilizando a amplitude completa para maior ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Supinador",
+		"m_group" : "Antebraço",
+		"moviment" : "Supinação"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Internos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Externos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Excêntrica",
+		"joint" : "Joelho",
+		"m_portion" : "Bíceps Femoral",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Excêntrica",
+		"joint" : "Joelho",
+		"m_portion" : "Semitendíneo",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Excêntrica",
+		"joint" : "Joelho",
+		"m_portion" : "Semimembranáceo",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Concêntrico",
+		"joint" : "Joelho",
+		"m_portion" : "Bíceps Femoral",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Concêntrico",
+		"joint" : "Joelho",
+		"m_portion" : "Semitendíneo",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 93,
+		"name" : "Cadeira Flexora",
+		"description" : "A flexora é um exercício isolador que trabalha principalmente os músculos posteriores da coxa (isquiotibiais). Consiste em flexionar os joelhos contra uma resistência, aproximando os calcanhares dos glúteos. Pode ser realizada nas versões sentada, deitada ou em pé, utilizando máquinas específicas.",
+		"role" : "Concêntrico",
+		"joint" : "Joelho",
+		"m_portion" : "Semimembranáceo",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Romboide Menor",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Romboide Maior",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Levantador da Escápula",
+		"m_group" : "Costas",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Supinador",
+		"m_group" : "Antebraço",
+		"moviment" : "Pronação"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Curta",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 94,
+		"name" : "Rosca Concentrada",
+		"description" : "A rosca bíceps é um exercício que trabalha principalmente os músculos bíceps braquial, braquial e braquiorradial. Consiste em flexionar os cotovelos levantando uma carga e retornando lentamente à posição inicial. A execução deve ser controlada, mantendo o tronco ereto e os cotovelos estáveis. Pode ser realizada com halteres ou barra, utilizando a amplitude completa para maximizar a ativação muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Antebraço (Rádio-ulnar)",
+		"m_portion" : "Supinador",
+		"m_group" : "Antebraço",
+		"moviment" : "Supinação"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Estabilizador",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquial",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Estabilizador",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Lateral",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Estabilizador",
+		"joint" : "Cotovelo",
+		"m_portion" : "Braquiorradial",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Excêntrica",
+		"joint" : "Punho e Intercarpais",
+		"m_portion" : "Flexor Radial do Carpo",
+		"m_group" : "Antebraço",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Excêntrica",
+		"joint" : "Punho e Intercarpais",
+		"m_portion" : "Flexor Ulnar do Carpo",
+		"m_group" : "Antebraço",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Excêntrica",
+		"joint" : "Punho e Intercarpais",
+		"m_portion" : "Palmar Longo",
+		"m_group" : "Antebraço",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Concêntrico",
+		"joint" : "Punho e Intercarpais",
+		"m_portion" : "Flexor Radial do Carpo",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Concêntrico",
+		"joint" : "Punho e Intercarpais",
+		"m_portion" : "Flexor Ulnar do Carpo",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 95,
+		"name" : "Rosca de Punho",
+		"description" : "A flexão de punhos é um exercício isolador que trabalha os músculos flexores do antebraço. Consiste em flexionar os punhos contra uma resistência, elevando as mãos e retornando lentamente à posição inicial. Pode ser realizada sentado, com os antebraços apoiados nas coxas ou em um banco, utilizando halteres ou barra. É frequentemente combinada com a extensão de punhos para desenvolver o antebraço de forma equilibrada.",
+		"role" : "Concêntrico",
+		"joint" : "Punho e Intercarpais",
+		"m_portion" : "Palmar Longo",
+		"m_group" : "Antebraço",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 96,
+		"name" : "Extensão de Lombar",
+		"description" : "A extensão lombar é um exercício que trabalha principalmente os músculos eretores da espinha, responsáveis pela extensão e estabilização da coluna vertebral. Geralmente é realizada em um banco específico, elevando o tronco de maneira controlada. Pode ser feita com o peso corporal ou com cargas adicionais. É importante manter a coluna em posição neutra e evitar ultrapassar sua amplitude natural de movimento.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 96,
+		"name" : "Extensão de Lombar",
+		"description" : "A extensão lombar é um exercício que trabalha principalmente os músculos eretores da espinha, responsáveis pela extensão e estabilização da coluna vertebral. Geralmente é realizada em um banco específico, elevando o tronco de maneira controlada. Pode ser feita com o peso corporal ou com cargas adicionais. É importante manter a coluna em posição neutra e evitar ultrapassar sua amplitude natural de movimento.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Multífido",
+		"m_group" : "Core",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 96,
+		"name" : "Extensão de Lombar",
+		"description" : "A extensão lombar é um exercício que trabalha principalmente os músculos eretores da espinha, responsáveis pela extensão e estabilização da coluna vertebral. Geralmente é realizada em um banco específico, elevando o tronco de maneira controlada. Pode ser feita com o peso corporal ou com cargas adicionais. É importante manter a coluna em posição neutra e evitar ultrapassar sua amplitude natural de movimento.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Internos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 96,
+		"name" : "Extensão de Lombar",
+		"description" : "A extensão lombar é um exercício que trabalha principalmente os músculos eretores da espinha, responsáveis pela extensão e estabilização da coluna vertebral. Geralmente é realizada em um banco específico, elevando o tronco de maneira controlada. Pode ser feita com o peso corporal ou com cargas adicionais. É importante manter a coluna em posição neutra e evitar ultrapassar sua amplitude natural de movimento.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Externos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 96,
+		"name" : "Extensão de Lombar",
+		"description" : "A extensão lombar é um exercício que trabalha principalmente os músculos eretores da espinha, responsáveis pela extensão e estabilização da coluna vertebral. Geralmente é realizada em um banco específico, elevando o tronco de maneira controlada. Pode ser feita com o peso corporal ou com cargas adicionais. É importante manter a coluna em posição neutra e evitar ultrapassar sua amplitude natural de movimento.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 96,
+		"name" : "Extensão de Lombar",
+		"description" : "A extensão lombar é um exercício que trabalha principalmente os músculos eretores da espinha, responsáveis pela extensão e estabilização da coluna vertebral. Geralmente é realizada em um banco específico, elevando o tronco de maneira controlada. Pode ser feita com o peso corporal ou com cargas adicionais. É importante manter a coluna em posição neutra e evitar ultrapassar sua amplitude natural de movimento.",
+		"role" : "Excêntrica",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 96,
+		"name" : "Extensão de Lombar",
+		"description" : "A extensão lombar é um exercício que trabalha principalmente os músculos eretores da espinha, responsáveis pela extensão e estabilização da coluna vertebral. Geralmente é realizada em um banco específico, elevando o tronco de maneira controlada. Pode ser feita com o peso corporal ou com cargas adicionais. É importante manter a coluna em posição neutra e evitar ultrapassar sua amplitude natural de movimento.",
+		"role" : "Concêntrico",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Depressão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Menor",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Maior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Levantador da Escápula",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Multífido",
+		"m_group" : "Core",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Excêntrica",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Excêntrica",
+		"joint" : "Joelho",
+		"m_portion" : "Reto Femoral",
+		"m_group" : "Quadríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Excêntrica",
+		"joint" : "Quadril",
+		"m_portion" : "Iliopsoas",
+		"m_group" : "Quadril",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Concêntrico",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Concêntrico",
+		"joint" : "Joelho",
+		"m_portion" : "Reto Femoral",
+		"m_group" : "Quadríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 97,
+		"name" : "Remada na Máquina",
+		"description" : "O remo ergométrico é um exercício aeróbico que trabalha o corpo inteiro, envolvendo principalmente pernas, abdômen, costas e braços. Simula o movimento da remada e pode ser realizado em aparelhos com resistência a ar, água ou sistema magnético. A execução é dividida em quatro fases: posição inicial, impulso, finalização e recuperação. É importante manter a coluna neutra e coordenar os movimentos das pernas, do tronco e dos braços para garantir eficiência e evitar lesões.",
+		"role" : "Concêntrico",
+		"joint" : "Quadril",
+		"m_portion" : "Iliopsoas",
+		"m_group" : "Quadril",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Estabilizador",
+		"joint" : "Pelve",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Inclinação Posterior"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Estabilizador",
+		"joint" : "Pelve",
+		"m_portion" : "Multífido",
+		"m_group" : "Core",
+		"moviment" : "Inclinação Posterior"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Estabilizador",
+		"joint" : "Pelve",
+		"m_portion" : "Oblíquos Internos",
+		"m_group" : "Core",
+		"moviment" : "Inclinação Posterior"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Estabilizador",
+		"joint" : "Pelve",
+		"m_portion" : "Oblíquos Externos",
+		"m_group" : "Core",
+		"moviment" : "Inclinação Posterior"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Estabilizador",
+		"joint" : "Pelve",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Inclinação Posterior"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Estabilizador",
+		"joint" : "Joelho",
+		"m_portion" : "Bíceps Femoral",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Estabilizador",
+		"joint" : "Joelho",
+		"m_portion" : "Semitendíneo",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Estabilizador",
+		"joint" : "Joelho",
+		"m_portion" : "Semimembranáceo",
+		"m_group" : "Isquiotibiais",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Excêntrica",
+		"joint" : "Quadril",
+		"m_portion" : "Máximo",
+		"m_group" : "Glúteos",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 98,
+		"name" : "Elevação Pélvica (Hip Thrust)",
+		"description" : "O hip thrust, ou elevação pélvica, é um exercício que trabalha principalmente o glúteo máximo. Consiste em elevar o quadril contra uma resistência, geralmente com a parte superior das costas apoiada em um banco e uma carga posicionada sobre o quadril. É um exercício eficiente para desenvolver força e hipertrofia dos glúteos.",
+		"role" : "Concêntrico",
+		"joint" : "Quadril",
+		"m_portion" : "Máximo",
+		"m_group" : "Glúteos",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Escapulotorácica",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Escapulotorácica",
+		"m_portion" : "Serrátil Anterior",
+		"m_group" : "Peitoral",
+		"moviment" : "Rotação Inferior"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Grande Dorsal",
+		"m_group" : "Costas",
+		"moviment" : "Abdução"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Escapulotorácica",
+		"m_portion" : "Serrátil Anterior",
+		"m_group" : "Peitoral",
+		"moviment" : "Rotação Superior"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Grande Dorsal",
+		"m_group" : "Costas",
+		"moviment" : "Adução"
+	},
+	{
+		"id" : 183,
+		"name" : "Barra Fixa (Pull-Up)",
+		"description" : "A barra fixa é um exercício que trabalha principalmente os músculos das costas, especialmente o latíssimo do dorso, além do trapézio e bíceps. Consiste em elevar o corpo suspenso em uma barra, flexionando os cotovelos até aproximar o peito da barra. Pode ser realizada com pegada pronada, supinada ou neutra, variando o recrutamento muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Superior",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Médio",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Menor",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Romboide Maior",
+		"m_group" : "Costas",
+		"moviment" : "Adução (Retração)"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Levantador da Escápula",
+		"m_group" : "Costas",
+		"moviment" : "Elevação"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Lateral",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 186,
+		"name" : "Tríceps Testa",
+		"description" : "A extensão de tríceps deitado, também conhecida como tríceps testa, é um exercício isolador que trabalha as três porções do tríceps braquial. Consiste em flexionar e estender os cotovelos enquanto se segura uma barra ou halteres, geralmente deitado em um banco. É eficiente para desenvolver força e hipertrofia dos tríceps.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Lateral",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Internos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Oblíquos Externos",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Eretores da Espinha",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Serrátil Anterior",
+		"m_group" : "Peitoral",
+		"moviment" : "Rotação Inferior"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Serrátil Anterior",
+		"m_group" : "Peitoral",
+		"moviment" : "Rotação Superior"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Bíceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 189,
+		"name" : "Flexão de Braço",
+		"description" : "A flexão de braços é um exercício que utiliza o peso corporal para trabalhar principalmente peitoral, tríceps e deltoide anterior, além de envolver o abdômen e outros músculos estabilizadores. Consiste em elevar e abaixar o corpo utilizando os braços, mantendo o tronco alinhado. Pode ser realizada em diferentes variações, como flexão aberta e flexão diamante, para modificar a ênfase muscular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Estabilizador",
+		"joint" : "Escapulotorácica",
+		"m_portion" : "Serrátil Anterior",
+		"m_group" : "Peitoral",
+		"moviment" : "Abdução (Protração)"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Estabilizador",
+		"joint" : "Escapulotorácica",
+		"m_portion" : "Serrátil Anterior",
+		"m_group" : "Peitoral",
+		"moviment" : "Rotação Superior"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Estabilizador",
+		"joint" : "Escápula e Clavícula",
+		"m_portion" : "Trapézio Inferior",
+		"m_group" : "Costas",
+		"moviment" : "Depressão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Transverso do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Estabilizador",
+		"joint" : "Coluna Torácica e Lombar",
+		"m_portion" : "Reto do Abdome",
+		"m_group" : "Core",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Medial (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Excêntrica",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Inferior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Medial",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Excêntrica",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Lateral",
+		"m_group" : "Tríceps",
+		"moviment" : "Flexão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Medial (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Medial (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Adução"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Inferior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Porção Inferior (Maior)",
+		"m_group" : "Peitoral",
+		"moviment" : "Adução"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Escapulotorácica",
+		"m_portion" : "Menor",
+		"m_group" : "Peitoral",
+		"moviment" : "Depressão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Ombro (Glenoumeral)",
+		"m_portion" : "Grande Dorsal",
+		"m_group" : "Costas",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Longa",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Medial",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	},
+	{
+		"id" : 200,
+		"name" : "Paralela",
+		"description" : "Exercício de empurrar com o peso do corpo, realizado em barras paralelas. O praticante apoia as mãos nas barras com os cotovelos estendidos e o corpo suspenso. Desce flexionando os cotovelos, com leve inclinação do tronco à frente para maior ênfase no peitoral, até os ombros ficarem aproximadamente na altura dos cotovelos. Depois sobe estendendo os cotovelos até a posição inicial. Trabalha principalmente tríceps braquial e peitoral, com participação do deltoide anterior e estabilização escapular.",
+		"role" : "Concêntrico",
+		"joint" : "Cotovelo",
+		"m_portion" : "Cabeça Lateral",
+		"m_group" : "Tríceps",
+		"moviment" : "Extensão"
+	}
+]
