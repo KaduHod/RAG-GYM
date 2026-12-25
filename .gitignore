@@ -2,3 +2,4 @@ venv
 node_modules
 chroma_db
 package-lock.json
+.env
