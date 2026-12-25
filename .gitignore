@@ -3,3 +3,4 @@ node_modules
 chroma_db
 package-lock.json
 .env
+__pycache__

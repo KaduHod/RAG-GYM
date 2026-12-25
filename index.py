@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import os
+from re import search
 import time
 from typing import List, Dict, Any
 __import__('pysqlite3')
@@ -11,6 +12,7 @@ from sentence_transformers import SentenceTransformer
 import numpy as np
 import json
 import torch
+from negacao import build_chroma_filters
 
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -30,11 +32,13 @@ def read_json(file_path):
 # SECTION 2: VECTOR DATABASE SETUP
 # ========================================
 
-def setup_vector_database(chunks: List[Dict], model):
+def setup_vector_database(model):
     client = chromadb.PersistentClient(path="./chroma_db")
     collection = client.get_or_create_collection('exercises_data')
     if collection.count() != 0:
         return collection
+
+    chunks = read_json('dados_para_criar_embeddings.json')
 
     ids = [chunk["id"] for chunk in chunks]
     documents = [chunk["content"] for chunk in chunks]
@@ -62,16 +66,11 @@ def setup_vector_database(chunks: List[Dict], model):
 # ========================================
 
 def process_user_query(query: str, model):
-    print("\n🔍 PROCESSANDO CONSULTA")
-
     query_embedding = model.encode(
         query.strip(),
         convert_to_numpy=True,
         normalize_embeddings=True
     )
-
-    print(f"🤖 Modelo: {MODEL_NAME}")
-    print(f"📐 Dimensões: {query_embedding.shape}")
 
     return query_embedding
 
@@ -80,14 +79,19 @@ def process_user_query(query: str, model):
 # SECTION 4: VECTOR SEARCH
 # ========================================
 
-def search_vector_database(collection, query_embedding, top_k: int = 3):
-    # Perform vector search
-    results = collection.query(
-        query_embeddings=[query_embedding.tolist()],
-        n_results=top_k  # How many results are returned?
-    )
+def search_vector_database(collection, query_embedding, top_k: int = 3, where_document=None):
+    query_kwargs = {
+        "query_embeddings": [query_embedding.tolist()],
+        "n_results": top_k,
+    }
+
+    if where_document is not None:
+        query_kwargs["where_document"] = where_document
+
+    results = collection.query(**query_kwargs)
 
     search_results = []
+
     for i, (doc_id, distance, content, metadata) in enumerate(zip(
         results['ids'][0],
         results['distances'][0],
@@ -105,37 +109,36 @@ def search_vector_database(collection, query_embedding, top_k: int = 3):
     return search_results
 
 def run_complete_rag_pipeline(query: str, model):
-    chunks = read_json('dados_embbedings.json')
-
-    collection = setup_vector_database(chunks, model)
+    collection = setup_vector_database(model)
 
     query_embedding = process_user_query(query, model)
 
-    search_results = search_vector_database(collection, query_embedding)
+    filters = build_chroma_filters(query)
+    if filters["has_negation"]:
+        # aplicar filtro no ChromaDB
+        # talvez usar um top_k maior, já que alguns serão excluídos
+        top_k = 10
+    else:
+        top_k = 4
 
-    print(search_results)
+    search_results = search_vector_database(collection, query_embedding, top_k, filters['where_document'])
 
-    return 1
+    return search_results
 
 # ========================================
 # MAIN EXECUTION
 # ========================================
 
 if __name__ == "__main__":
-    test_queries = [
-        "Exercicio que tem o nome do Arnold", "Exercicio que trabalha o braço, principalmente o biceps", "Exercicio que usa o peso corporal"
-    ]
-    # Run demo for each query
-    for i, query in enumerate(test_queries, 1):
-        print(f"\n{'='*60}")
-        print(f"DEMO {i}: {query}")
-        print(f"{'='*60}")
+    while True:
+        query = input("Qual a sua pesquisa? (ou 'sair' para encerrar): ")
 
-        try:
-            run_complete_rag_pipeline(query, model)
-        except Exception as e:
-            print(f"❌ Error in demo {i}: {e}")
+        if query.lower() == "sair":
+            print("Encerrando...")
+            break
 
-        if i < len(test_queries):
-            input("\nPress Enter to continue to next demo...")
-
+        resultados = run_complete_rag_pipeline(query, model)
+        for result in resultados:
+            print(result['metadata']['exercise_name'])
+            print(result['similarity'])
+            print()
