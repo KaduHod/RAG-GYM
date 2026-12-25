@@ -18,6 +18,10 @@ DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
+COLLECTION = "movekit"
+
+DOC_PATH = "movekit/movekit.documents.json"
+
 model = SentenceTransformer(
     MODEL_NAME,
     device=DEVICE
@@ -34,11 +38,11 @@ def read_json(file_path):
 
 def setup_vector_database(model):
     client = chromadb.PersistentClient(path="./chroma_db")
-    collection = client.get_or_create_collection('exercises_data')
+    collection = client.get_or_create_collection(COLLECTION)
     if collection.count() != 0:
         return collection
 
-    chunks = read_json('dados_para_criar_embeddings.json')
+    chunks = read_json(DOC_PATH)
 
     ids = [chunk["id"] for chunk in chunks]
     documents = [chunk["content"] for chunk in chunks]
@@ -115,8 +119,6 @@ def run_complete_rag_pipeline(query: str, model):
 
     filters = build_chroma_filters(query)
     if filters["has_negation"]:
-        # aplicar filtro no ChromaDB
-        # talvez usar um top_k maior, já que alguns serão excluídos
         top_k = 10
     else:
         top_k = 4
