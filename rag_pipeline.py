@@ -13,20 +13,33 @@ import numpy as np
 import json
 import torch
 from negacao import build_chroma_filters
+from dotenv import load_dotenv
+
+# 1. Carrega o .env ANTES de qualquer import que leia as variáveis
+load_dotenv()
 
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
-#MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-MODEL_NAME = "cnmoro/portuguese-multilingual-e5-small"
+CONFIG = {
+    "movekit": {
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "collection": "movekit",
+        "doc_path": "movekit/movekit.documents.json"
+    },
+    "docs": {
+        "model": "cnmoro/portuguese-multilingual-e5-small",
+        "collection": "gov_seguranca_informacao",
+        "doc_path": "gov_seguranca_informacao/gov_docs_para_embedding.json"
+    }
+}
 
-COLLECTION = "gov_seguranca_informacao"
+def set_up_model(model):
+    return SentenceTransformer(
+        model,
+        device=DEVICE,
+        token=os.environ.get("HUGGING_FACE_TOKEN")
+    )
 
-DOC_PATH = "gov_seguranca_informacao/gov_docs_para_embedding.json"
-
-model = SentenceTransformer(
-    MODEL_NAME,
-    device=DEVICE
-)
 
 
 def read_json(file_path):
@@ -37,16 +50,17 @@ def read_json(file_path):
 # SECTION 2: VECTOR DATABASE SETUP
 # ========================================
 
-def setup_vector_database(model, limpar_base=False):
+def setup_vector_database(config, limpar_base=False):
     client = chromadb.PersistentClient(path="./chroma_db")
+    print(limpar_base, 'aqui')
     if limpar_base:
-        client.delete_collection(COLLECTION)
+        client.delete_collection(config['collection'])
 
-    collection = client.get_or_create_collection(COLLECTION)
+    collection = client.get_or_create_collection(config['collection'])
     if collection.count() != 0:
         return collection
 
-    chunks = read_json(DOC_PATH)
+    chunks = read_json(config['doc_path'])
 
     ids = [chunk["id"] for chunk in chunks]
     documents = [chunk["content"] for chunk in chunks]
@@ -116,16 +130,15 @@ def search_vector_database(collection, query_embedding, top_k: int = 3, where_do
 
     return search_results
 
-def run_complete_rag_pipeline(query: str, model, limpar_base=False):
-    collection = setup_vector_database(model)
-
+def run_complete_rag_pipeline(query: str, config, limpar_base=False):
+    model = set_up_model(config['model'])
+    collection = setup_vector_database(config, limpar_base)
     query_embedding = process_user_query(query, model)
-
     filters = build_chroma_filters(query)
     if filters["has_negation"]:
-        top_k = 10*2
+        top_k = 10
     else:
-        top_k = 4*2
+        top_k = 4
 
     search_results = search_vector_database(collection, query_embedding, top_k, filters['where_document'])
 
@@ -135,7 +148,6 @@ if __name__ == "__main__":
     limpar = "limpar_base=1" in sys.argv or (
         len(sys.argv) > 1 and sys.argv[1] == "limpar_base=1"
     )
-    print(limpar)
     while True:
         query = input("Qual a sua pesquisa? (ou 'sair' para encerrar): ")
 
@@ -143,9 +155,14 @@ if __name__ == "__main__":
             print("Encerrando...")
             break
 
-        resultados = run_complete_rag_pipeline(query, model, limpar)
+        resultados = run_complete_rag_pipeline(query, CONFIG['docs'], limpar)
         for result in resultados:
-            print(result['metadata']['id'])
+            print("######################")
+            for chave, valor in result['metadata'].items():
+                print(f"{chave}: {valor}")
+
+            print('-------------------')
             print(result['content'])
-            print(result['similarity'])
+            similaridade = result['similarity']
+            print(f'-------- {similaridade} ---------')
             print()

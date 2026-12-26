@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import os
+import sys
 import json
 from pathlib import Path
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -25,9 +26,9 @@ def get_documents(path):
                 resultado[arquivo.name] = ""
     return resultado
 
-def load_and_chunk_documents(docs):
+def load_and_chunk_documents(docs, chunk_size=500, overlap=50):
     text_splitter = RecursiveCharacterTextSplitter(
-        chunk_size=400,  # What is the chunk size?
+        chunk_size=500,  # What is the chunk size?
         chunk_overlap=50,  # What is the overlap?
         length_function=len,
         separators=["\n\n", "\n", " ", ""]
@@ -52,8 +53,16 @@ def load_and_chunk_documents(docs):
 
 
 if __name__ == "__main__":
+    chunk_size = "chunk_size=" in sys.argv or (
+        len(sys.argv) > 1 and sys.argv[1] == "chunk_size="
+    )
+    overlap = "overlap=" in sys.argv or (
+        len(sys.argv) > 1 and sys.argv[1] == "overlap="
+    )
+    chunk_size = chunk_size if chunk_size else 500
+    overlap = overlap if overlap else 50
     path = Path("/home/carlos/projetos/rag/gov_seguranca_informacao/documents")
     result = get_documents(path)
-    chunks = load_and_chunk_documents(result)
+    chunks = load_and_chunk_documents(result, chunk_size, overlap)
     with open("/home/carlos/projetos/rag/gov_seguranca_informacao/gov_docs_para_embedding.json", "w", encoding="utf-8") as f:
         json.dump(chunks, f, ensure_ascii=False, indent=2)
