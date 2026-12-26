@@ -22,7 +22,8 @@ DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 CONFIG = {
     "movekit": {
-        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        # "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model": "Qwen/Qwen3-Embedding-0.6B",
         "collection": "movekit",
         "doc_path": "movekit/movekit.documents.json"
     },
@@ -50,9 +51,8 @@ def read_json(file_path):
 # SECTION 2: VECTOR DATABASE SETUP
 # ========================================
 
-def setup_vector_database(config, limpar_base=False):
+def setup_vector_database(config, model, limpar_base=False):
     client = chromadb.PersistentClient(path="./chroma_db")
-    print(limpar_base, 'aqui')
     if limpar_base:
         client.delete_collection(config['collection'])
 
@@ -132,7 +132,7 @@ def search_vector_database(collection, query_embedding, top_k: int = 3, where_do
 
 def run_complete_rag_pipeline(query: str, config, limpar_base=False):
     model = set_up_model(config['model'])
-    collection = setup_vector_database(config, limpar_base)
+    collection = setup_vector_database(config, model, limpar_base)
     query_embedding = process_user_query(query, model)
     filters = build_chroma_filters(query)
     if filters["has_negation"]:
@@ -155,7 +155,7 @@ if __name__ == "__main__":
             print("Encerrando...")
             break
 
-        resultados = run_complete_rag_pipeline(query, CONFIG['docs'], limpar)
+        resultados = run_complete_rag_pipeline(query, CONFIG['movekit'], limpar)
         for result in resultados:
             print("######################")
             for chave, valor in result['metadata'].items():
