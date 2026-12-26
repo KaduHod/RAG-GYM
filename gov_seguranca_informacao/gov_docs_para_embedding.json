@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "guia_gov.pdf_chunk_0",
+    "content": "Guia sobre\nSegurança\nda Informação\ndesde a Concepção\ne por Padrão\nPrograma de Privacidade e\nSegurança da Informação\nPPSI 2.0\nVersão 1.0\nBrasília, 28 de outubro de 2026\nGUIA SOBRE SEGURANÇA DA INFORMAÇÃO DESDE A CONCEPÇÃO E POR PADRÃO\nMINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS\nEsther Dweck\nMinistra\nSECRETARIA DE GOVERNO DIGITAL\nRogério Souza Mascarenhas\nSecretário de Governo Digital",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_0"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_1",
+    "content": "Secretário de Governo Digital\nDIRETORIA DE PRIVACIDADE E SEGURANÇA DA INFORMAÇÃO\nLeonardo Rodrigo Ferreira\nDiretor de Privacidade e Segurança da Informação\nCOORDENAÇÃO-GERAL DE PRIVACIDADE\nMarta Juvina de Medeiros\nCoordenadora-Geral de Privacidade\nCOORDENAÇÃO-GERAL DE SEGURANÇA DA INFORMAÇÃO\nLoriza Andrade Vaz de Melo\nCoordenadora-Geral de Segurança da Informação\nEQUIPE TÉCNICA DE ELABORAÇÃO",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_1"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_2",
+    "content": "EQUIPE TÉCNICA DE ELABORAÇÃO\nMarcelo Rosas Alves\nThainan Cardoso Rezende\nRickson César da Cruz Silva\nRejane Monique Brelaz Castro\nRenan Heiji Susuki\nEQUIPE DE REVISÃO\nAnderson Souza de Araújo\nMarta Juvina de Medeiros\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\nHistórico de versões\nData Versão Descrição Autor\nEquipe Técnica de\n28/10/2026 1.0 Elaboração do conteúdo\nElaboração",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_2"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_3",
+    "content": "28/10/2026 1.0 Elaboração do conteúdo\nElaboração\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\nSumário\nLicença Creative Commons ............................................................................................................ 5\nMedidas do Framework do PPSI 2.0 apoiadas por este documento ............................................ 6",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_3"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_4",
+    "content": "1 Introdução .................................................................................................................................. 9\n1.1 Histórico .................................................................................................................................. 9",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_4"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_5",
+    "content": "1.2 Segurança desde a concepção (security by design) .............................................................. 10\n1.3 Segurança por padrão (security by default) .......................................................................... 10\n2 Princípios da segurança da informação desde a concepção e por padrão .............................. 12",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_5"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_6",
+    "content": "2.1 Princípio da minimização da superfície de ataque ................................................................ 12\n2.2 Princípio da segurança por padrão ....................................................................................... 13\n2.3 Princípio do privilégio mínimo .............................................................................................. 14",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_6"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_7",
+    "content": "2.4 Princípio da defesa em profundidade ................................................................................... 15\n2.5 Princípio da falha e recuperação segura ............................................................................... 16\n2.6 Princípio da não confiança implícita em serviços externos .................................................. 18",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_7"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_8",
+    "content": "2.7 Princípio da segregação de funções ...................................................................................... 19\n2.8 Princípio do projeto aberto ................................................................................................... 20\n2.9 Princípio da simplicidade dos mecanismos de segurança .................................................... 21",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_8"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_9",
+    "content": "2.10 Princípio da correção adequada de falhas de segurança .................................................... 22\n3 Recomendações finais .............................................................................................................. 24\nReferências bibliográficas ........................................................................................................... 25",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_9"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_10",
+    "content": "Guia sobre Segurança da Informação desde a Concepção e por Padrão\n5\nLicença Creative Commons\nEsta obra está licenciada sob a Licença Creative Commons Atribuição-NãoComercial-\nSemDerivações 4.0 Internacional1.\nVocê está autorizado a copiar e redistribuir o conteúdo deste Guia e do respectivo Framework\npara uso interno e externo à sua organização, somente para fins não comerciais, desde que (i)",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_10"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_11",
+    "content": "o devido crédito seja dado à Secretaria de Governo Digital do Ministério da Gestão e da\nInovação em Serviços Públicos (SGD/MGI), e (ii) um link para a licença seja fornecido. Além\ndisso, não é permitida a distribuição de obras derivadas, remixadas, transformadas ou\ndesenvolvidas a partir deste Guia ou respectivo Framework.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_11"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_12",
+    "content": "1 Disponível em: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n6\nMedidas do Framework do PPSI 2.0 apoiadas por este\ndocumento2\nID Medida\nO órgão gerencia com segurança os ativos institucionais e soluções de\n4.6\nsoftware?\n4.7 O órgão gerencia contas padrão?\n4.8 O órgão desinstala ou desativa serviços desnecessários?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_12"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_13",
+    "content": "O órgão limita os privilégios de administrador às contas de administrador\n5.4\ndedicadas?\n5.6 O órgão centraliza a gestão de contas?\nO órgão exige autenticação multifator (MFA — Multi-Factor Authentication)\n6.3\npara soluções de software expostas externamente?\nO órgão exige autenticação multifator (MFA — Multi-Factor Authentication)\n6.5\npara acesso administrativo?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_13"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_14",
+    "content": "6.5\npara acesso administrativo?\n6.7 O órgão centraliza o controle de acesso?\n6.8 O órgão define e mantém o controle de acesso baseado em funções?\n7.1 O órgão estabelece e mantém um processo de gestão de vulnerabilidade?\n7.2 O órgão estabelece e mantém um processo de remediação?\n7.7 O órgão corrige vulnerabilidades detectadas?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_14"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_15",
+    "content": "7.7 O órgão corrige vulnerabilidades detectadas?\n8.1 O órgão estabelece e mantém um processo de gestão de logs de auditoria?\n8.2 O órgão coleta logs de auditoria?\n8.3 O órgão armazena adequadamente os logs de auditoria?\n8.4 O órgão padroniza a sincronização de tempo?\n8.5 O órgão coleta logs de auditoria detalhados?\n8.9 O órgão centraliza os logs de auditoria?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_15"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_16",
+    "content": "8.9 O órgão centraliza os logs de auditoria?\n2 O apoio indicado nesta tabela refere-se à contribuição conceitual e técnica das orientações apresentadas neste\nGuia para a implementação das respectivas medidas do Framework do PPSI 2.0. A aplicação dessas orientações\nnão comprova, isoladamente, o atendimento integral às medidas relacionadas, que pode ser evidenciado pelo",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_16"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_17",
+    "content": "órgão ou entidade, conforme os critérios aplicáveis, mediante processos, configurações, registros, relatórios,\ntestes e demais evidências pertinentes.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n7\n11.3 O órgão protege os dados de recuperação?\nO órgão estabelece e mantém uma instância isolada de dados de\n11.4\nrecuperação?\n11.5 O órgão testa a recuperação dos dados?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_17"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_18",
+    "content": "11.5 O órgão testa a recuperação dos dados?\n12.2 O órgão estabelece e mantém uma arquitetura de rede segura?\n12.4 O órgão elabora e mantém diagramas de arquitetura?\n12.6 O órgão utiliza protocolos seguros de comunicação e gerenciamento de rede?\nO órgão utiliza e mantém recursos computacionais dedicados para todas as\n12.8\natividades administrativas de TI?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_18"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_19",
+    "content": "12.8\natividades administrativas de TI?\n13.1 O órgão centraliza alertas de eventos de segurança?\n13.4 O órgão realiza filtragem de tráfego entre os segmentos de rede?\nO órgão descreve os requisitos mínimos de segurança da informação nos\n15.4\ncontratos dos provedores de serviços?\n15.5 O órgão avalia provedores de serviços?\n15.6 O órgão monitora provedores de serviço?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_19"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_20",
+    "content": "15.6 O órgão monitora provedores de serviço?\n15.7 O órgão encerra de forma segura o contrato com o provedor de serviços?\nO órgão estabelece e mantém um processo de desenvolvimento seguro de\n16.1\naplicações?\nO órgão estabelece e gerencia um inventário de componentes de software de\n16.4\nterceiros?\n16.5 O órgão usa componentes de software de terceiros atualizados e confiáveis?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_20"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_21",
+    "content": "O órgão usa modelos de configurações de proteção padrão para\n16.7\ninfraestrutura de aplicações?\n16.8 O órgão separa sistemas de produção e não produção?\nO órgão treina desenvolvedores em conceitos de segurança de aplicações e\n16.9\ncodificação segura?\nO órgão reutiliza os módulos ou serviços validados quanto aos requisitos de\n16.11\nsegurança das aplicações?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_21"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_22",
+    "content": "16.11\nsegurança das aplicações?\n16.12 O órgão implementa verificações de segurança em nível de código?\n16.14 O órgão realiza a modelagem de ameaças?\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n8\nO órgão estabelece e mantém um processo institucional para notificar\n17.3\nincidentes de segurança da informação?",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_22"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_23",
+    "content": "17.3\nincidentes de segurança da informação?\n17.8 O órgão realiza análises pós-incidente de segurança da informação?\n18.1 O órgão elabora e mantém um programa de teste de intrusão (pentest)?\n18.3 O órgão corrige os resultados dos testes de intrusão (pentest)?\n18.4 O órgão valida as medidas de segurança?\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n9\n1 Introdução",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_23"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_24",
+    "content": "9\n1 Introdução\nEste Guia tem por objetivo apresentar princípios e práticas de segurança desde a concepção e\npor padrão, a fim de orientar sua consideração nas decisões relacionadas às soluções de\nTecnologia da Informação e Comunicação (TIC).\nO documento destina-se aos gestores de TIC e de segurança da informação, arquitetos de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_24"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_25",
+    "content": "soluções, desenvolvedores, equipes de infraestrutura e operação, responsáveis pelo\nplanejamento e pela fiscalização de contratações de TIC e demais agentes envolvidos na\nconcepção, aquisição, desenvolvimento, configuração, implantação, operação, manutenção e\ndesativação de soluções de TIC.\nAs orientações aplicam-se, conforme a finalidade, a criticidade e os riscos envolvidos, às",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_25"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_26",
+    "content": "soluções de software e aos ativos institucionais, incluindo aplicações, serviços, interfaces de\nprogramação de aplicações, sistemas operacionais, servidores, dispositivos de rede, ambientes\nem nuvem e demais componentes tecnológicos utilizados pelo órgão ou entidade.\nO Guia tem natureza orientativa e não estabelece arquitetura, tecnologia ou método de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_26"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_27",
+    "content": "desenvolvimento específico. Convém considerar essas orientações de forma proporcional aos\nriscos e adaptá-las às características da solução e ao contexto institucional. Também não\nsubstitui as obrigações legais, normativas, contratuais ou institucionais aplicáveis, nem os\nprocessos específicos de gestão de riscos, desenvolvimento seguro, gestão de vulnerabilidades,",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_27"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_28",
+    "content": "gestão de mudanças, testes de segurança e resposta a incidentes.\nPara utilizar este Guia, recomenda-se identificar os princípios aplicáveis à solução, avaliar as\npráticas correspondentes e incorporá-las, conforme o caso, aos requisitos, às decisões de\narquitetura, às configurações, aos testes, aos critérios de contratação e às atividades de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_28"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_29",
+    "content": "operação e manutenção. Os exemplos apresentados não são exaustivos e podem ser\ncomplementados de acordo com os riscos e as necessidades de cada organização.\n1.1 Histórico\nOs fundamentos do projeto seguro de sistemas computacionais antecedem a consolidação da\nexpressão “security by design”. Em 1975, Jerome H. Saltzer e Michael D. Schroeder publicaram",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_29"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_30",
+    "content": "o artigo The Protection of Information in Computer Systems, no qual sistematizaram princípios\ndestinados a orientar o projeto de mecanismos de proteção e reduzir a ocorrência e a gravidade\nde falhas de segurança [1].\nOs autores apresentaram oito princípios de projeto: economia de mecanismos (economy of\nmechanism), padrões à prova de falhas (fail-safe defaults), mediação completa (complete",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_30"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_31",
+    "content": "mediation), projeto aberto (open design), separação de privilégios (separation of privilege),\nprivilégio mínimo (least privilege), menor mecanismo comum (least common mechanism) e\naceitabilidade psicológica (psychological acceptability) [1].\nEsses princípios procuram reduzir a quantidade e a gravidade de falhas nos mecanismos de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_31"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_32",
+    "content": "proteção. Entre eles, o princípio fail-safe defaults determina que as decisões de acesso sejam\nfundamentadas em permissões explícitas: na ausência de autorização, o acesso é, por princípio,\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n10\nnegado. O princípio do privilégio mínimo, por sua vez, estabelece que usuários e programas",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_32"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_33",
+    "content": "disponham somente dos privilégios necessários à execução de suas funções [1].\nCom a evolução da engenharia de software e da segurança de aplicações, os fundamentos de\nproteção foram incorporados e adaptados a novos contextos. Nesse sentido, a comunidade do\nOpen Worldwide Application Security Project (OWASP) consolidou dez princípios básicos de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_33"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_34",
+    "content": "segurança desde a concepção, retirados da edição anterior de seu Guia de Desenvolvimento\n(Developer Guide), baseado em referências clássicas e práticas de desenvolvimento seguro.\nEsses princípios foram alinhados aos conceitos de proteção da clássica obra “Writing Secure\nCode”, de Howard e LeBlanc (2002) [2]. Assim, os dez princípios apresentados no Capítulo 2",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_34"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_35",
+    "content": "deste Guia adotam como referência essa padronização histórica da OWASP [2], sendo aqui\ncomplementados pelo novo OWASP Secure by Design Framework [3].\nParalelamente, no campo da proteção de dados pessoais, Ann Cavoukian desenvolveu, a partir\nda década de 1990, a abordagem de privacidade desde a concepção (privacy by design),",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_35"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_36",
+    "content": "posteriormente organizada em sete princípios fundamentais [4]. Embora privacy by design e\nsecurity by design tenham escopos próprios, ambas incorporam requisitos de proteção às\ndecisões de concepção e implementação, em oposição a abordagens exclusivamente\ncorretivas.\nNo ordenamento jurídico brasileiro, essa orientação também está presente na Lei nº 13.709,",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_36"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_37",
+    "content": "de 14 de agosto de 2018 — Lei Geral de Proteção de Dados Pessoais (LGPD). O art. 46, § 2º,\ndetermina que as medidas de segurança, técnicas e administrativas sejam observadas desde a\nfase de concepção do produto ou serviço até sua execução [5].\n1.2 Segurança desde a concepção (security by design)\nSegurança desde a concepção consiste em considerar os requisitos e riscos de segurança nas",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_37"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_38",
+    "content": "decisões relacionadas ao negócio, à arquitetura e à implementação de uma solução, integrando\nos controles necessários às diferentes etapas de seu desenvolvimento e utilização.\nO OWASP orienta que os requisitos de segurança sejam identificados e incorporados ao projeto\ndo sistema [2]. Outras abordagens, como a da Agência de Segurança Cibernética e",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_38"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_39",
+    "content": "Infraestrutura dos EUA (Cybersecurity and Infrastructure Security Agency — CISA), reforçam que\na segurança deve ser integrada à concepção e ao desenvolvimento do produto, em vez de\ndepender predominantemente de medidas corretivas após sua implantação [7].\nNesse mesmo sentido, o glossário do Gabinete de Segurança Institucional da Presidência da",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_39"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_40",
+    "content": "República (GSI/PR) destaca a relevância do security by design para a indústria de segurança da\ninformação. O glossário define o conceito como a prática de planejar a segurança desde as fases\niniciais de desenvolvimento de um novo software, com o objetivo de identificar e mitigar\nameaças e riscos aplicáveis [8].\n1.3 Segurança por padrão (security by default)",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_40"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_41",
+    "content": "1.3 Segurança por padrão (security by default)\nA segurança por padrão estabelece que a configuração inicial de uma solução privilegia o estado\nmais seguro compatível com sua finalidade. Funcionalidades, serviços, permissões e interfaces\ndesnecessários permanecem, preferencialmente, desabilitados ou restritos até que sua\nutilização seja expressamente necessária e autorizada [6].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_41"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_42",
+    "content": "Guia sobre Segurança da Informação desde a Concepção e por Padrão\n11\nA CISA reforça essa abordagem ao orientar que os produtos ofereçam configurações seguras\npor padrão, com controles essenciais de segurança habilitados e sem custos adicionais para os\nusuários. Além disso, destaca-se a responsabilidade dos fabricantes quanto à segurança de seus",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_42"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_43",
+    "content": "produtos, a qual deve contar com o apoio da alta administração, a divulgação clara das medidas\nadotadas e o acompanhamento constante dos riscos envolvidos. Dessa forma, busca-se garantir\numa proteção básica desde o início, reduzindo a necessidade de configurações e ações\nadicionais por parte dos usuários [7].\nAlém disso, a Agência da União Europeia para a Cibersegurança (European Union Agency for",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_43"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_44",
+    "content": "Cybersecurity — ENISA) destaca que a segurança por padrão atua de forma complementar à\nsegurança desde a concepção, concentrando-se na configuração inicial fornecida ao usuário. A\nAgência alerta que, mesmo que um sistema tenha sido bem projetado, ele pode se tornar\nvulnerável caso seja entregue com configurações de fábrica inseguras ou excessivamente\npermissivas [9].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_44"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_45",
+    "content": "permissivas [9].\nCom base nesses fundamentos, o Capítulo 2 apresenta os dez princípios adotados (Figura 1)\nneste Guia e exemplos de aplicação em soluções de TIC, em alinhamento com os controles do\nPPSI 2.0 [10].\nFigura 1: Dez princípios da segurança da informação desde a concepção e por padrão abordados neste Guia.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n12",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_45"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_46",
+    "content": "12\n2 Princípios da segurança da informação desde a\nconcepção e por padrão\nEste Capítulo apresenta dez princípios adotados como referência para orientar o projeto e o\ndesenvolvimento seguro de soluções de TIC. A estrutura tem como base os conceitos dos\nprincípios de segurança apresentada pelo OWASP [2, 6], complementada por referências",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_46"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_47",
+    "content": "contemporâneas e aplicada ao contexto do Programa de Privacidade e Segurança da\nInformação [10].\nConvém considerar os princípios apresentados neste Capítulo, conforme aplicável, nas decisões\nrelacionadas à concepção, à arquitetura, ao desenvolvimento, à aquisição, à configuração, aos\ntestes, à implantação, à operação, à manutenção e à desativação das soluções de TIC. A forma",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_47"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_48",
+    "content": "e o nível de aplicação de cada princípio podem ser ajustados de acordo com a finalidade, a\ncriticidade e os riscos da solução, bem como com os requisitos legais, normativos, contratuais\ne institucionais aplicáveis.\nPara facilitar a compreensão e a aplicação, cada princípio é acompanhado de práticas\nrecomendadas, que consistem em sugestões de técnicas e estratégias para sua implementação.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_48"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_49",
+    "content": "2.1 Princípio da minimização da superfície de ataque\nO princípio da minimização da superfície de ataque consiste em reduzir a quantidade de\nrecursos, funções e caminhos disponíveis que um agente malicioso pode tentar explorar em um\nsistema [2]. Quanto maior a quantidade de funcionalidades, interfaces, serviços e portas",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_49"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_50",
+    "content": "expostos, maior tende a ser a superfície de ataque. Por isso, é prudente eliminar ou desativar\npreviamente tudo o que não for estritamente essencial para o funcionamento do serviço [9].\nEste princípio é detalhado no controle SA-15(5) do National Institute of Standards and\nTechnology (NIST), na publicação NIST SP 800-53 rev. 5 [11], que orienta o desenvolvedor a",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_50"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_51",
+    "content": "reduzir a superfície de ataque do sistema a limites definidos pela organização. Em convergência,\na ABNT NBR ISO/IEC 27002 estabelece que, antes da operacionalização de um software, convém\navaliar a redução da superfície de exposição e a aplicação do princípio do privilégio mínimo [12].\nAs normas reforçam que a redução da exposição contribui para diminuir as oportunidades de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_51"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_52",
+    "content": "exploração e a ocorrência de incidentes cibernéticos.\nPráticas recomendadas:\n• Desativação ou remoção de recursos e funções não essenciais nas aplicações: Convém\nremover ou desabilitar funcionalidades, componentes e serviços não necessários,\nespecialmente quando sua necessidade não justificar a exposição adicional introduzida",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_52"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_53",
+    "content": "no sistema [9, 11]. É oportuno avaliar as funcionalidades secundárias ou pouco utilizadas\nquanto à sua real necessidade e, quando apropriado, simplificá-las, redesenhá-las ou\nremovê-las, de modo a limitar os pontos potencialmente exploráveis por agentes\nmaliciosos [2]. Essa redução lógica contribui para diminuir a quantidade de caminhos\ndisponíveis para tentativas de exploração [2].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_53"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_54",
+    "content": "disponíveis para tentativas de exploração [2].\n• Desativação sistemática de portas, serviços e recursos desnecessários: Recomenda-se\ndesativar ou desinstalar portas de rede, serviços de infraestrutura e componentes de\nsoftware que não possuam justificativa técnica ou operacional documentada, tanto em\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n13",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_54"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_55",
+    "content": "13\nservidores quanto em estações de trabalho. Essa medida reduz os vetores de exposição\ne simplifica o gerenciamento de vulnerabilidades [9, 12].\n• Restrição de acesso técnico a painéis administrativos e canais de atualização: É\nrecomendável restringir a exposição direta à internet de painéis de controle, interfaces\nadministrativas, interfaces de programação de aplicações (Application Programming",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_55"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_56",
+    "content": "Interfaces — APIs) não destinadas à exposição pública e canais de atualização de\nsistemas [9]. Para APIs públicas, convém considerar disponibilização mediante controles\nde segurança adequados, como autenticação, autorização, criptografia das\ncomunicações, limitação de requisições e monitoramento. Nesses pontos críticos de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_56"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_57",
+    "content": "entrada, é apropriado adotar isolamento e proteção por barreiras lógicas, permitindo o\nacesso técnico apenas a usuários devidamente autenticados e autorizados,\npreferencialmente com autenticação multifator (Multi-Factor Authentication — MFA),\nquando aplicável.\n• Remoção de resíduos de desenvolvimento, programas de teste e arquivos",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_57"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_58",
+    "content": "temporários: Antes da implantação no ambiente operacional, recomenda-se que a\nequipe responsável remova do pacote e dos servidores de produção todos os artefatos\nnão necessários à execução, tais como código-fonte não requerido em tempo de\nexecução, ferramentas de depuração (debugging), dados de teste, arquivos temporários",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_58"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_59",
+    "content": "e credenciais de desenvolvimento. Convém incorporar essa verificação como etapa\nautomatizada no pipeline de entrega (Continuos integration/Continuos Delivery —\nCI/CD), assegurando a geração de evidências que comprovem o descarte desses\nelementos antes do envio do software para produção.\n2.2 Princípio da segurança por padrão",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_59"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_60",
+    "content": "2.2 Princípio da segurança por padrão\nO princípio da segurança por padrão estabelece que sistemas, aplicações e demais soluções de\nTecnologia da Informação e Comunicação (TIC) são preferencialmente disponibilizados com\nconfigurações iniciais que privilegiem a segurança. Convém limitar, quando aplicável, as\nfuncionalidades habilitadas apenas ao necessário para o funcionamento da solução,",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_60"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_61",
+    "content": "recomendando-se que recursos desnecessários ou incompatíveis com os requisitos de\nsegurança permaneçam desabilitados ou restritos [6, 7].\nAs configurações de proteção são definidas, documentadas e mantidas de acordo com os riscos,\na criticidade da solução e padrões reconhecidos de segurança. A adoção de linhas de base de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_61"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_62",
+    "content": "configuração é uma prática recomendável para os componentes da infraestrutura, tais como\nservidores, bancos de dados, servidores web, contêineres, aplicações e serviços em nuvem. A\nconformidade com as configurações definidas deve ser verificada periodicamente, de forma\nmanual ou automatizada, conforme a criticidade e a capacidade técnica do órgão ou entidade\n[10].\nPráticas recomendadas:",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_62"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_63",
+    "content": "[10].\nPráticas recomendadas:\n• Substituição de senhas padrão de fábrica: Convém substituir as credenciais padrão\nantes de colocar em operação equipamentos de rede ou softwares que contenham\nsenhas administrativas universais fornecidas pelos fabricantes [7]. Em caso de novos\nsistemas disponibilizados pela instituição, recomenda-se que o primeiro acesso exija",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_63"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_64",
+    "content": "automaticamente a criação de uma senha exclusiva e robusta antes de liberar o uso da\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n14\naplicação [9]. Essa barreira impede invasões automáticas em massa baseadas em\ncredenciais padrão conhecidas ou comprometidas.\n• Habilitação de autenticação multifator (MFA): Recomenda-se exigir autenticação",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_64"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_65",
+    "content": "multifator (MFA) habilitada por padrão no acesso técnico aos painéis de administração\nda rede, aos sistemas expostos na internet e às contas críticas, admitindo-se a\ndesativação apenas mediante ação explícita e controlada [7, 9]. Enquanto a MFA não\nestiver configurada, convém que o sistema emita alertas recorrentes [7]. Essa medida",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_65"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_66",
+    "content": "reduz o risco de comprometimento de contas decorrente do roubo de credenciais.\n• Integração de logon único (SSO) baseada em protocolos abertos: Recomenda-se que\nos sistemas de informação governamentais sejam desenvolvidos ou adquiridos com\nsuporte a logon único (Single Sign-On — SSO), permitindo a integração com o provedor",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_66"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_67",
+    "content": "de identidade do órgão por meio de protocolos abertos e consolidados no mercado,\ncomo SAML (Security Assertion Markup Language) e OpenID Connect [7]. Essa medida\nreduz o volume de credenciais, simplifica a gestão centralizada e agiliza a revogação de\nacessos, sendo conveniente adotar controles rigorosos de segurança sobre o ambiente\nde autenticação centralizado.\n2.3 Princípio do privilégio mínimo",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_67"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_68",
+    "content": "2.3 Princípio do privilégio mínimo\nO princípio do privilégio mínimo estabelece que os usuários possuem somente os privilégios e\nrecursos necessários ao desempenho das funções para as quais foram autorizados. Esses\nprivilégios devem ser concedidos com granularidade adequada e, quando aplicável, limitados\nao período necessário para a realização da atividade [1, 6, 7]. O OWASP mantém essa",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_68"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_69",
+    "content": "formulação em seu Developer Guide atual, incluindo expressamente pessoas e processos e a\nlimitação temporal dos privilégios.\nA aplicação do princípio limita as ações que podem ser realizadas por uma identidade ou\nprocesso e reduz o impacto potencial decorrente do comprometimento de contas. Para sua\nimplementação, convém considerar tanto as permissões atribuídas aos usuários quanto",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_69"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_70",
+    "content": "aquelas concedidas a processos, contas de serviço, aplicações, bancos de dados e demais\ncomponentes que interajam com recursos protegidos [6, 11]. O NIST SP 800-53 rev. 5 no\ncontrole AC-6 adota definição equivalente, segundo a qual cada entidade deve receber apenas\nos recursos e autorizações mínimos necessários ao desempenho de sua função.\nPráticas recomendadas:",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_70"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_71",
+    "content": "Práticas recomendadas:\n• Uso de contas de usuário comum para atividades rotineiras: É recomendável que a\ninstituição restrinja o uso de contas administrativas durante atividades rotineiras de TIC,\nincentivando o uso de contas de perfil comum para ações triviais como e-mail,\nnavegação web e edição de documentos. A elevação de privilégios deve ser reservada",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_71"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_72",
+    "content": "para necessidades técnicas pontuais e temporárias [9]. Essa medida previne que o\ncomprometimento de uma estação de trabalho resulte no controle total ou na\nparalisação das proteções da rede.\n• Matriz de permissões e privilégio mínimo: Orienta-se a definição de permissões\nmínimas viáveis para cada papel ou serviço no sistema. Essa prática pode envolver o",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_72"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_73",
+    "content": "mapeamento explícito dos papéis principais (como usuário, suporte e administrador) e\ndos serviços essenciais (como APIs, provisionamento e atualizações), especificando para\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n15\ncada um as ações permitidas (leitura, escrita ou administração) e os recursos acessíveis\n(APIs, tabelas ou buckets) [9].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_73"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_74",
+    "content": "(APIs, tabelas ou buckets) [9].\n• Concessão de privilégios temporários sob demanda: Convém que a concessão de\ndireitos de acesso altamente privilegiados para manutenção ou suporte de software\nocorra de forma temporária, sob demanda e com prazo de validade predefinido,\npreferencialmente mediante mecanismo de acesso just-in-time (JIT), com revogação",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_74"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_75",
+    "content": "automática. Procedimentos de acesso emergencial (break-glass) podem ser tratados\nseparadamente e restritos a situações excepcionais [12].\n• Revisão periódica e monitoramento contínuo de privilégios e direitos de acesso ativos:\nConvém realizar revisões periódicas das permissões concedidas, verificando as contas\nativas de usuários e de serviços do órgão. Qualquer conta identificada como inativa ou",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_75"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_76",
+    "content": "com permissões que superem as necessidades profissionais atuais pode ser desativada\nou ajustada conforme o risco para o patamar seguro mínimo [12].\n2.4 Princípio da defesa em profundidade\nO princípio da defesa em profundidade estabelece a adoção de múltiplas camadas de proteção,\ncompostas por controles complementares, de modo que a falha de um mecanismo de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_76"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_77",
+    "content": "segurança não resulte, isoladamente, no comprometimento da solução. É recomendável\ndistribuir as medidas de defesa entre os diferentes componentes, considerando os riscos\nassociados à arquitetura [2]. O OWASP caracteriza a defesa em profundidade justamente pela\ncombinação de múltiplos controles para mitigar pontos únicos de comprometimento.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_77"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_78",
+    "content": "A aplicação do princípio pressupõe que os controles sejam selecionados e organizados de forma\ncomplementar, evitando dependência exclusiva de uma única medida de proteção. Essa\nabordagem permite que, diante da ineficácia de uma camada, outros mecanismos possam\nprevenir a progressão de um ataque. O NIST SP 800-53 rev. 5 define defesa em profundidade",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_78"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_79",
+    "content": "como uma estratégia que integra pessoas, tecnologia e capacidades operacionais para\nestabelecer barreiras em múltiplas camadas da organização [11].\nPráticas recomendadas:\n• Validação de dados em múltiplos níveis do software: Convém combinar controles\ncomplementares para mitigar riscos de formas distintas, tornando vulnerabilidades",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_79"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_80",
+    "content": "graves difíceis de explorar. Na codificação segura, isso se reflete em medidas como\nvalidação em camadas, auditoria centralizada e mediação completa em cada solicitação\na recurso protegido, validação no servidor, autorização por objeto/função,\nobservabilidade — garantindo que, mesmo se uma camada falhar, outras impeçam um\nataque bem-sucedido [2].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_80"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_81",
+    "content": "ataque bem-sucedido [2].\n• Isolamento de canais de rede por meio de segmentação lógica: É recomendável que a\ninfraestrutura tecnológica seja organizada em domínios de rede separados (como rede\nadministrativa, rede de servidores e rede de computadores comuns dos usuários),\nprotegidos por firewalls de rede e locais [12]. Esse isolamento em camadas reduz a",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_81"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_82",
+    "content": "possibilidade de movimento lateral e limita o alcance do comprometimento, caso uma\nestação de trabalho seja infectada.\n• Combinação de controles de prevenção, detecção e correção: Recomenda-se integrar\na arquitetura de segurança do órgão mediante a combinação de ações preventivas\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n16",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_82"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_83",
+    "content": "16\n(como autenticação multifator), detectivas (como sistemas de alarme e logs de\nauditoria) e corretivas [9, 11]. Essa coordenação assegura que, se um agente malicioso\npassar pelas barreiras preventivas, as ferramentas de monitoramento alertarão\nimediatamente a equipe técnica, que poderá conter os impactos.\n• Coleta e centralização de logs de auditoria em múltiplos níveis: Convém gerar e reter",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_83"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_84",
+    "content": "registros de eventos (logs) detalhados nos diferentes componentes da infraestrutura\ntecnológica e das aplicações — como roteadores, firewalls, servidores e sistemas\ncorporativos. Recomenda-se registrar as ações críticas (como tentativas de logon,\nalteração de permissões, exclusão de dados e outras operações relevantes definidas",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_84"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_85",
+    "content": "segundo o risco), utilizando marcações de data e hora baseadas em um servidor\nconfiável, sincronizado via NTP (Network Time Protocol). A centralização e a integração\ndesses logs em uma solução como o SIEM (Security Information and Event Management)\ngarantem que a equipe de TI disponha de dados precisos para monitorar a rede,",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_85"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_86",
+    "content": "identificar anomalias e investigar incidentes com agilidade, mesmo que outras barreiras\nde proteção tenham falhado [7, 9, 12].\n• Defesas contra programas maliciosos na borda e nos computadores de usuários: É\nrecomendável avaliar ferramentas automáticas de detecção e prevenção de códigos\nmaliciosos tanto nos principais pontos de entrada de dados, como servidores de e-mail",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_86"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_87",
+    "content": "e gateways de rede, quanto nos computadores e servidores locais. Essa proteção em\nmúltiplas camadas reduz o risco de que malwares ocultos ou outros conteúdos\nmaliciosos ultrapassem as barreiras de perímetro e alcancem as estações de trabalho\nsem serem detectados. Essa abordagem é especialmente relevante em cenários nos",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_87"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_88",
+    "content": "quais a camada de borda não consegue inspecionar determinados conteúdos de forma\nintegral [12].\n2.5 Princípio da falha e recuperação segura\nO princípio da falha e recuperação segura orienta que a ocorrência de erros em componentes\ntecnológicos e as ações adotadas para sua restauração não devem violar as políticas de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_88"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_89",
+    "content": "segurança da instituição [6]. Dessa forma, diferencia-se a falha segura da recuperação segura.\nNa primeira, o sistema responde a interrupções transicionando automaticamente para um\nestado de proteção — encerrando serviços ou restringindo privilégios para impedir acessos\nindevidos e vazamentos [11]. Já a segunda abrange os procedimentos de restauração (como",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_89"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_90",
+    "content": "rollback e ressincronização), permitindo retomar a operação de forma contínua sem\ncomprometer a integridade e a confidencialidade do sistema.\nHistoricamente, esse princípio dialoga com o conceito de \"padrões à prova de falhas\" (fail-safe\ndefaults), formulado por Jerome Saltzer e Michael Schroeder [1], o qual estabelece a negação",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_90"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_91",
+    "content": "por padrão na ausência de permissão explícita. Em referenciais contemporâneos, a diretriz é\nformalizada pelo controle SA-8(24) do NIST SP 800-53 rev. 5 [11] e encontra respaldo na ABNT\nNBR ISO/IEC 27002:2022, no âmbito da prontidão de TIC para a continuidade de negócios e\ndiretrizes de codificação segura [12]. A aplicação integrada dessas recomendações desde a fase",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_91"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_92",
+    "content": "de projeto fortalece a resiliência institucional e a continuidade dos serviços frente a incidentes\ncibernéticos.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n17\nPráticas recomendadas:\n• Tratamento controlado de exceções e erros no código de aplicações: Recomenda-se\nque os desenvolvedores da instituição construam softwares capazes de interceptar",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_92"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_93",
+    "content": "falhas internas no processamento de transações, evitando comportamentos\ninesperados do sistema. Na eventualidade de uma falha ou exceção em comandos de\nvalidação ou verificação de acesso, convém que a aplicação adote por padrão uma\npostura restritiva e abortiva — interrompendo e revertendo a transação de forma segura",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_93"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_94",
+    "content": "(rollback), além de bloquear o acesso em vez de conceder privilégios. Essa diretriz\ngarante a integridade dos dados, simplifica a verificação do código e previne que agentes\nmaliciosos explorem erros para obter elevação ilícita de privilégios [2, 6].\n• Ocultação de mensagens técnicas de erro ao usuário final: É recomendável configurar",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_94"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_95",
+    "content": "a aplicação para não expor mensagens de depuração detalhadas ou stack traces (rastros\nde execução do código) quando ocorrer uma falha durante o processamento. Em vez de\nexibir o erro interno do banco de dados ou detalhes da infraestrutura, o sistema pode\napresentar uma mensagem genérica e amigável ao cidadão, registrando o erro",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_95"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_96",
+    "content": "detalhado apenas em logs de auditoria protegidos. Isso reduz o risco de que agentes\nmaliciosos obtenham informações valiosas sobre a arquitetura do órgão para planejar\nataques direcionados [12].\n• Configuração de tráfego de rede baseada em negação padrão: Recomenda-se que os\nsistemas e dispositivos de rede adotem a negação implícita de tráfego como diretriz",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_96"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_97",
+    "content": "padrão (deny-all/permit-by-exception), liberando fluxos de entrada e saída estritamente\nmediante exceções justificadas em interfaces sob gestão e para sistemas autorizados.\nEssa abordagem assegura que, em caso de falha, inconsistência de regra ou tráfego não\nidentificado, o ambiente permaneça em estado protegido, operando exclusivamente\ncom conexões essenciais, documentadas e aprovadas [1, 11].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_97"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_98",
+    "content": "• Reversibilidade técnica e planos de reversão em manutenções de sistemas: Convém\nque a equipe de tecnologia elabore e documente um plano de reversão detalhado antes\nde aplicar qualquer pacote de alteração técnica, correção ou atualização de sistemas.\nCaso a aplicação da mudança falhe durante o processo, recomenda-se que a instituição",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_98"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_99",
+    "content": "disponha de meios para retornar o ambiente prontamente ao seu último estado seguro\ne estável conhecido, evitando a permanência de sistemas em condição incompleta,\ninstável ou vulnerável [12].\n• Testes e validação periódica da restauração de cópias de segurança (backups): É\nrecomendável realizar testes periódicos em ambientes controlados e isolados para",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_99"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_100",
+    "content": "confirmar que as cópias de segurança geradas podem ser efetivamente restauradas em\ncaso de desastre. Essa verificação operacional de falhas ajuda a assegurar que os\nprocedimentos de recuperação técnica estejam corretos e que a organização consiga\nrestabelecer o funcionamento de seus softwares críticos sem comprometer a",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_100"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_101",
+    "content": "integridade e a confidencialidade das informações dos cidadãos [12]. Além disso,\nrecomenda-se a guarda dos backups em locais protegidos e preferencialmente\ndiferentes do ambiente de produção. Por fim, convém proteger as cópias de segurança\npor meio de controles de acesso e criptografia.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n18",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_101"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_102",
+    "content": "18\n2.6 Princípio da não confiança implícita em serviços externos\nO princípio da não confiança implícita em serviços orienta que a instituição evite conceder\nconfiança automática a sistemas, serviços, componentes ou parceiros externos. Como esses\nambientes estão sujeitos a políticas, proteções e controles que não se encontram integralmente",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_102"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_103",
+    "content": "sob a governança do órgão, recomenda-se que dados, conexões e informações oriundos de\nfontes externas sejam avaliados de acordo com o risco associado e submetidos aos controles\nde segurança aplicáveis. Essa postura contribui para reduzir a exposição a falhas,\ncomprometimentos e fraudes originados em ambientes que a instituição não controla\ndiretamente [2].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_103"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_104",
+    "content": "diretamente [2].\nEsse princípio é compatível com a abordagem de confiança zero (Zero Trust), que reforça a\nnecessidade de verificação explícita e contínua, evitando que a confiança seja concedida apenas\nem razão da origem, localização ou pertencimento prévio a determinado ambiente.\nDe forma complementar, a preocupação com os riscos associados a serviços e provedores",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_104"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_105",
+    "content": "externos encontra correspondência no controle SA-9 (External System Services) do NIST SP 800-\n53 rev. 5 [11] e no Controle 15 (Service Provider Management) do Center for Internet Security\nControls v8.1 (CIS) [13]. Esses referenciais reforçam a necessidade de estabelecer requisitos de\nsegurança, avaliar riscos, definir responsabilidades e acompanhar os controles aplicáveis aos",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_105"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_106",
+    "content": "serviços fornecidos por terceiros ao longo de sua relação com a instituição.\nPráticas recomendadas:\n• Validação rigorosa de dados externos (entradas): Convém validar entradas conforme\ntipo, formato, tamanho, faixa e regras de negócio; aplicar parametrização e codificação\nde saída conforme o contexto; rejeitar entradas inválidas de forma segura de todos os",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_106"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_107",
+    "content": "dados enviados por sistemas de parceiros ou fornecedores antes de exibi-los ou\nprocessá-los. Essa prática impede a entrada de informações corrompidas ou de\ncomandos maliciosos escondidos nas integrações. A validação pode conferir\nautomaticamente o tipo, o formato e o tamanho máximo de cada dado recebido [11,\n13].\n• Exigência de segurança em contratos de TI e monitoramento: É recomendável",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_107"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_108",
+    "content": "considerar, conforme os riscos institucionais, as cláusulas de segurança da informação\nnos contratos com prestadores de serviços de TIC. Os termos podem contemplar\nresponsabilidades específicas, incluindo, mas não se limitando a: uso de criptografia,\ncorreção de vulnerabilidades, níveis de serviço para correção, descarte seguro de dados",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_108"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_109",
+    "content": "do órgão após o encerramento do serviço, devolução/eliminação comprovada,\nrequisitos de resposta e notificação de incidentes, direito de auditoria, localização e\ntransferência de dados, subcontratação, continuidade, fornecimento de evidências e,\nquando houver dados pessoais, atendimento às regras da Agência Nacional de Proteção",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_109"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_110",
+    "content": "de Dados (ANPD) e demais exigências pertinentes [10, 14]. Além disso, convém realizar\nanálises técnicas para verificar se os parceiros cumprem as regras de segurança\nestabelecidas. Esse monitoramento ocorre por meio de relatórios de auditoria de\nsegurança das empresas e comprovações de testes realizados por analistas\nindependentes.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_110"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_111",
+    "content": "independentes.\n• Criptografia e autenticação para integrações (APIs): Nas integrações, convém proteger\nos dados em trânsito e autenticar as partes conforme o risco, com autorização por\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n19\nescopo, gestão de chaves/segredos, expiração e rotação de credenciais, protegendo o\ncanal contra interceptações e falsificações [11, 12].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_111"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_112",
+    "content": "• Revogação rápida de acessos e descarte seguro de dados: Assim que um contrato com\nfornecedor for finalizado, é recomendável prever a revogação tempestiva das\ncredenciais de acesso e verificar, quando aplicável, o descarte seguro de todos os dados\ndo órgão em posse do parceiro. Essa ação impede que credenciais não utilizadas (contas\nórfãs) sejam exploradas por agentes maliciosos no futuro [11].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_112"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_113",
+    "content": "2.7 Princípio da segregação de funções\nA segregação de funções é um princípio de segurança que distribui tarefas críticas entre duas\nou mais pessoas ou funções distintas [6]. Isso significa que convém estruturar atividades\ncríticas, quando aplicável, de modo a evitar que uma única pessoa concentre etapas\nincompatíveis de um mesmo processo [2].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_113"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_114",
+    "content": "incompatíveis de um mesmo processo [2].\nEssa divisão de responsabilidades reduz o risco de abuso de privilégios, erros humanos, fraudes\ne desvios de conduta, especialmente quando determinadas ações dependem da participação\nou da validação de mais de uma pessoa [11]. Esse princípio relaciona-se ao conceito clássico de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_114"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_115",
+    "content": "“separação de privilégios” (separation of privilege), formulado por Saltzer e Schroeder [1],\nembora os dois conceitos não sejam equivalentes. A segregação de funções concentra-se na\ndistribuição de responsabilidades e de atividades potencialmente conflitantes entre diferentes\npessoas ou funções, enquanto a separação de privilégios estabelece que determinadas",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_115"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_116",
+    "content": "operações sensíveis dependam da combinação de condições ou privilégios distintos.\nA segregação de funções também é prevista na ABNT NBR ISO/IEC 27002, na seção “Segregação\nde funções” [12], nas orientações da OWASP [2, 6] e no controle AC-5 do NIST SP 800-53 rev. 5\n[11]. Esses referenciais convergem para a necessidade de evitar a concentração indevida de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_116"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_117",
+    "content": "responsabilidades incompatíveis e de estabelecer mecanismos de controle que reduzam o risco\nde erros, fraudes e uso inadequado de privilégios.\nPráticas recomendadas:\n• Separação física ou lógica entre os ambientes de desenvolvimento, teste,\nhomologação e produção: É recomendável manter ambientes computacionais\nsegregados e independentes para o desenvolvimento, o teste e a execução oficial de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_117"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_118",
+    "content": "seus softwares. Convém restringir os direitos de acesso privilegiado de desenvolvedores\ne testadores, de modo que a publicação de códigos ou alterações no ambiente de\nprodução ocorra mediante processos controlados e aprovação de uma instância\nindependente. Essa barreira previne que alterações incorretas, instabilidades ou códigos",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_118"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_119",
+    "content": "maliciosos entrem em funcionamento acidentalmente nos serviços entregues ao\ncidadão [12].\n• Regras de segregação de funções no modelo de autorização: Convém que a concessão\nde acessos por meio de perfis e papéis (Role-Based Accesc Control — RBAC) seja\norientada pelo princípio da segregação de funções (Segregation of Duties — SoD).",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_119"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_120",
+    "content": "Recomenda-se evitar a clonagem de perfis e mapear explicitamente as combinações de\npermissões incompatíveis — como acumular as funções de solicitar e aprovar uma\nmesma operação —, utilizando controles preventivos e detectivos contra o acúmulo de\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n20\nprivilégios [2, 12]. Caso ocorram exceções temporárias, convém que sejam submetidas",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_120"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_121",
+    "content": "a uma aprovação formal e a revisões periódicas [11].\n• Realização de testes de intrusão e auditorias técnicas de segurança por equipes\nindependentes: Sempre que a criticidade e a capacidade institucional justificarem, é\nrecomendável que essas avaliações sejam conduzidas por profissionais com\nindependência em relação à implementação; quando isso não for viável, adotar revisão",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_121"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_122",
+    "content": "cruzada e registrar a limitação. Essa separação técnica de responsabilidades assegura\nque as avaliações sejam neutras, descobrindo brechas de segurança de forma imparcial.\n2.8 Princípio do projeto aberto\nO princípio do projeto aberto determina que a segurança de um sistema de tecnologia da\ninformação não depende de manter o seu funcionamento ou arquitetura em segredo. Em vez",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_122"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_123",
+    "content": "de ocultar como o software funciona — prática ineficiente chamada de “segurança por\nobscuridade” — convém fundamentar a proteção em chaves protegidas, senhas fortes,\nautenticação robusta e no uso de padrões de segurança amplamente reconhecidos e testados\npela comunidade. Esse cuidado na fase de concepção garante que as barreiras de segurança",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_123"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_124",
+    "content": "continuem funcionando mesmo que um agente malicioso descubra as especificações técnicas\nda aplicação [2, 9].\nEste conceito foi abordado por Jerome Saltzer e Michael Schroeder em 1975 como o pilar do\n\"projeto aberto\", estabelecendo que o mecanismo de proteção de dados não deve ser secreto\n[1]. Ele é amplamente recomendado pelas diretrizes de arquitetura da Agência da União",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_124"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_125",
+    "content": "Europeia para a Cibersegurança (ENISA) [9], e pelas boas práticas da OWASP [2, 6]. Conforme\nessas referências, o emprego de arquiteturas abertas, padronizadas e bem documentadas\nfavorece auditorias, testes de vulnerabilidade e a melhoria contínua do sistema ao longo do\ntempo [9].\nPráticas recomendadas:\n• Documentação rastreável e passível de revisão das decisões de arquitetura de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_125"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_126",
+    "content": "segurança: É recomendável manter a documentação interna atualizada da arquitetura\nde segurança que detalhe as barreiras de rede, os modelos de controle de acesso, as\ntecnologias de proteção utilizadas nos sistemas, classificação, acesso e proteção da\ndocumentação, além de registros de decisão arquitetural, premissas, ameaças,",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_126"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_127",
+    "content": "alternativas e riscos residuais. Essa documentação clara permite que a segurança das\naplicações seja facilmente revisada e testada pelas equipes responsáveis, sem\ncomprometer a eficácia das defesas da organização [9]. Ressalta-se, contudo, que o\nacesso a este documento deve ser restrito estritamente aos membros da equipe interna\nautorizados para suas funções.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_127"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_128",
+    "content": "autorizados para suas funções.\n• Uso de padrões, protocolos e mecanismos de segurança consolidados: Ao projetar\nsistemas de tecnologia da informação (TI), convém evitar a criação de mecanismos\ncriptográficos próprios e secretos, adotando padrões de comunicação seguros (como\nTransport Layer Security — TLS), protocolos de autorização (como OAuth 2.0) e formatos",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_128"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_129",
+    "content": "padronizados de token (como Jason Web Token — JWT), amplamente revisados e\nadotados pela comunidade técnica [9]. A segurança das transações fundamenta-se\npreferencialmente na proteção adequada das chaves criptográficas, credenciais e\ndemais segredos utilizados, e não no sigilo dos mecanismos empregados.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n21",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_129"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_130",
+    "content": "21\n• Separação e proteção de segredos técnicos do código-fonte: Convém evitar o\narmazenamento de senhas, chaves de criptografia e códigos de acesso (tokens)\ndiretamente gravados no código-fonte das aplicações. É recomendável gerenciar esses\nsegredos operacionais de forma isolada por meio de cofres ou ferramentas de gestão\nseguras [12].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_130"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_131",
+    "content": "seguras [12].\n• Criação de canal público para recebimento de notificações de vulnerabilidades:\nRecomenda-se que o órgão disponibilize um canal de comunicação transparente e de\nfácil acesso para que cidadãos e pesquisadores de segurança cibernética possam\nreportar eventuais falhas identificadas nos sistemas. Além disso, uma política de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_131"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_132",
+    "content": "divulgação coordenada de vulnerabilidades com definição de escopo, informações\nesperadas, prazo de confirmação, regras de boa-fé, triagem, comunicação, tratamento\ne eventual publicação pode ser considerada [12]. Essas práticas de divulgação\nresponsável impedem que falhas fiquem ocultas e sejam exploradas por agentes\nmaliciosos, permitindo que a instituição trate os riscos proativamente.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_132"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_133",
+    "content": "2.9 Princípio da simplicidade dos mecanismos de segurança\nO princípio da simplicidade dos mecanismos de segurança estabelece que a arquitetura e o\ncódigo dos controles de proteção devem ser projetados de forma tão enxuta, clara e direta\nquanto possível. Cabe ressaltar que a simplicidade arquitetural não é sinônimo de fragilidade",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_133"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_134",
+    "content": "ou de redução no nível de proteção. Trata-se, na verdade, do combate à complexidade\ndesnecessária no projeto e na implementação do sistema: códigos e estruturas complexos\naumentam a quantidade de instruções e caminhos de execução, o que oculta falhas de\nprogramação e dificulta a identificação de vulnerabilidades.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_134"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_135",
+    "content": "Dessa forma, ao priorizar controles enxutos e eficazes, a instituição fortalece suas defesas,\nminimiza a superfície de ataque e reduz o risco de comportamentos imprevistos. A clareza do\nprojeto permite que auditores e analistas inspecionem, testem e verifiquem os mecanismos de\nproteção de maneira exaustiva e com alto grau de confiabilidade [2, 6].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_135"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_136",
+    "content": "Este pilar foi formulado originalmente por Jerome Saltzer e Michael Schroeder como o conceito\nde \"economia de mecanismo\" [1]. Ele é recomendado ativamente nas boas práticas globais de\nsegurança da OWASP [2, 6] e nas orientações de redução de complexidade do NIST SP 800-53\nrev.5 no controle SA-8(7) [11].\nPráticas recomendadas:",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_136"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_137",
+    "content": "Práticas recomendadas:\n• Facilidade de uso e compreensão dos mecanismos de segurança, inclusive por usuários\nnão especializados: Convém que os mecanismos de segurança e as configurações\npadrão sejam simples, intuitivos e integrados à rotina dos usuários. Dessa forma, é\npossível garantir a proteção do sistema de maneira natural, sem exigir conhecimentos",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_137"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_138",
+    "content": "técnicos especializados. É recomendável habilitar nas configurações iniciais, por padrão,\nas opções mais seguras — como menor exposição, comunicações criptografadas e\nregistro de logs — exigindo mínima intervenção do usuário. Proteções críticas não\npodem ser opcionais, devendo requerer controle explícito para qualquer modo inseguro\n[9].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_138"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_139",
+    "content": "[9].\n• Modularidade e camadas no projeto de segurança: A modularidade e o uso de camadas\ngerenciam a complexidade do sistema ao isolar funções em unidades lógicas e organizar\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n22\nsuas dependências. No design de segurança, esses princípios estendem a estrutura",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_139"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_140",
+    "content": "funcional para incluir confiança, privilégios e políticas, aplicando essa decomposição na\nseparação de processos, alocação de políticas em camadas e isolamento de privilégios\nbaseados em suporte de hardware [11].\n• Reutilização de componentes e serviços de segurança homologados: Convém evitar o\ndesenvolvimento desnecessário de soluções próprias de programação para resolver",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_140"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_141",
+    "content": "tarefas críticas de proteção, tais como controle de identidade, geração de logs de\nauditoria e criptografia. É preferível reutilizar módulos de segurança nativos dos\nsistemas operacionais e bibliotecas padronizadas que já tenham sido amplamente\ntestadas e aprovadas no mercado [6]. A reutilização deve vir acompanhada por uma",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_141"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_142",
+    "content": "gestão eficiente de dependências e da cadeia de suprimentos. Isso envolve o\nacompanhamento do inventário e SBOM (Software Bill of Materials), quando aplicável,\nalém do controle de origem, versão, integridade, licenças, vulnerabilidades conhecidas,\nfluxo de atualizações, suporte e procedimentos de substituição.\n• Escrita de código simples, direto e sem complexidade desnecessária: É aconselhável",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_142"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_143",
+    "content": "evitar arquiteturas excessivamente complexas de engenharia quando abordagens\nlógicas diretas resolverem o problema [2].\n2.10 Princípio da correção adequada de falhas de segurança\nO princípio da correção adequada de falhas de segurança estabelece que, ao identificar uma\nvulnerabilidade, a instituição deve entender sua causa raiz e criar testes específicos antes de",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_143"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_144",
+    "content": "aplicar uma correção técnica [2]. Esse cuidado impede que as equipes façam correções\nsuperficiais ou temporárias, que não resolvem a causa raiz e podem afetar outras partes do\nsistema. A aplicação desse princípio desde o início do projeto reduz riscos de regressões (novas\nfalhas ou retorno de erros antigos) em outros sistemas integrados que compartilham a mesma\nbase de código [2, 14].",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_144"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_145",
+    "content": "base de código [2, 14].\nPráticas recomendadas:\n• Execução de análise de causa raiz para evitar correções superficiais: É recomendável\nrealizar uma avaliação técnica da causa raiz para descobrir o motivo estrutural que gerou\na falha de segurança no código, em vez de apenas aplicar um remendo rápido (como\nmascarar um sintoma ou bloquear um único parâmetro). Essa investigação garante que",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_145"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_146",
+    "content": "a correção de segurança seja projetada de forma completa e definitiva, resolvendo o\nproblema lógico que permitia o ataque original [14].\n• Desenvolvimento de testes de segurança e prevenção de regressão: Antes de aplicar\nqualquer atualização de segurança no ambiente de produção, convém validar a correção\nem ambiente de testes que simule a falha identificada. A validação pode abranger os",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_146"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_147",
+    "content": "módulos e sistemas que compartilham o mesmo código, garantindo a eficácia da solução\ne prevenindo impactos indesejados (regressões) em outras funcionalidades essenciais\n[2].\n• Busca proativa por vulnerabilidades semelhantes em outros sistemas: Sempre que\numa falha técnica de segurança for descoberta e corrigida em um determinado software,",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_147"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_148",
+    "content": "é oportuno avaliar a ocorrência de falhas semelhantes em outros sistemas de\ninformação em busca de erros idênticos ou baseados nos mesmos padrões de projeto.\nEssa verificação impede que uma vulnerabilidade conhecida continue exposta em\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n23\nsistemas, aplicações e demais ativos tecnológicos do órgão apenas por estar em",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_148"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_149",
+    "content": "aplicações diferentes [14].\n• Atualização do processo de desenvolvimento seguro com lições aprendidas: Convém\nmanter registro das vulnerabilidades identificadas e suas respectivas correções em uma\nbase de conhecimento interna, para consulta pelas equipes de desenvolvimento. O\nhistórico pode subsidiar a atualização contínua das regras de codificação e dos processos",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_149"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_150",
+    "content": "internos de desenvolvimento seguro. Essa prática educa os desenvolvedores e evita que\nos mesmos erros de engenharia sejam cometidos em novos sistemas [14].\n• Investigação de causa raiz pós-incidentes cibernéticos: Recomenda-se realizar a análise\ntécnica pós-incidente — com registro detalhado e sem atribuição indevida de culpa —",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_150"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_151",
+    "content": "para identificar a causa raiz do evento e os controles de segurança que falharam ou\nforam insuficientes. Os resultados dessa análise podem ser documentados de forma\nrastreável e disponibilizados às áreas competentes, viabilizando a atualização do\nmapeamento de riscos e a implementação das correções definitivas no ambiente de TI.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_151"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_152",
+    "content": "• Priorização técnica de correções baseada em risco institucional: Convém estabelecer\ncritérios de triagem técnica para classificar a gravidade das vulnerabilidades descobertas\ne prazos de tratamento conforme a criticidade e os riscos. Essa classificação de\nseveridade garante que as falhas de segurança mais críticas — aquelas com maior",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_152"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_153",
+    "content": "probabilidade de exploração por agentes maliciosos — sejam corrigidas em caráter de\nurgência, otimizando a alocação de recursos e a proteção do patrimônio público.\nPor fim, a correção adequada de falhas de segurança pode abranger, de forma proporcional à\ncriticidade da solução e aos riscos envolvidos, a identificação ou o recebimento da informação",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_153"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_154",
+    "content": "sobre a vulnerabilidade, sua análise e priorização, a implementação e o teste da correção e a\nverificação de sua eficácia. As responsabilidades, os prazos, os critérios de classificação, os\nfluxos de comunicação e os registros aplicáveis podem constar dos instrumentos institucionais\nde gestão de vulnerabilidades do órgão ou entidade.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_154"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_155",
+    "content": "Guia sobre Segurança da Informação desde a Concepção e por Padrão\n24\n3 Recomendações finais\nA segurança desde a concepção e por padrão fortalece a governança, reduz riscos, melhora a\nprevisibilidade operacional e contribui para a maturidade e a resiliência dos órgãos e das\nentidades integrantes do SISP. Sua efetividade depende da integração com a gestão de riscos,",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_155"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_156",
+    "content": "o desenvolvimento seguro, a aquisição e a contratação de soluções, a gestão de mudanças, a\noperação de TIC, a gestão de vulnerabilidades e incidentes e a avaliação contínua da\nconformidade.\nConvém considerar os dez princípios apresentados neste Guia de forma proporcional à\nfinalidade, à criticidade e aos riscos de cada solução de TIC e incorporá-los, conforme aplicável,",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_156"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_157",
+    "content": "aos processos institucionais existentes. O ciclo PDCA (Plan-Do-Check-Act) [15] pode ser\nutilizado para apoiar essa incorporação e promover o aprimoramento contínuo:\n• Planejar (Plan): identificar os princípios aplicáveis à solução e incorporá-los aos\nrequisitos de segurança, às decisões de arquitetura, às configurações, aos instrumentos",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_157"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_158",
+    "content": "de contratação e ao planejamento dos testes e da operação, considerando os riscos e os\ncritérios de aceitação de riscos definidos pelo órgão ou entidade;\n• Executar (Do): implementar as práticas de segurança definidas no planejamento, de\nforma integrada às atividades de aquisição, desenvolvimento, configuração, testes,\nimplantação, operação e manutenção da solução;",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_158"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_159",
+    "content": "implantação, operação e manutenção da solução;\n• Verificar (Check): avaliar a implementação e a eficácia das práticas adotadas por meio\ndos mecanismos aplicáveis à solução, como revisões, testes de segurança,\nmonitoramento, auditorias e diagnósticos do Framework do PPSI 2.0, inclusive por meio\ndo acompanhamento dos respectivos indicadores de segurança da informação e de\nprivacidade; e",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_159"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_160",
+    "content": "privacidade; e\n• Agir (Act): corrigir as fragilidades identificadas, tratar os riscos não aceitáveis e\nincorporar as lições aprendidas ao aprimoramento dos requisitos, das configurações, da\narquitetura e dos processos relacionados à solução.\nA aplicação do ciclo PDCA não exige a criação de um processo independente para cada princípio.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_160"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_161",
+    "content": "Responsabilidades, prazos, critérios de aprovação, registros, indicadores e evidências podem\nser definidos nos processos e instrumentos institucionais pertinentes.\nA adoção sistemática dessa abordagem favorece a incorporação dos princípios às práticas\norganizacionais e o aprimoramento contínuo da segurança das soluções de TIC.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n25",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_161"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_162",
+    "content": "25\nReferências bibliográficas\n1. SALTZER, Jerome H.; SCHROEDER, Michael D. The protection of information in computer\nsystems. Proceedings of the IEEE, v. 63, n. 9, p. 1278-1308, set. 1975. DOI:\n10.1109/PROC.1975.9936. Disponível em:\nhttps://ieeexplore.ieee.org/abstract/document/1451869. Acesso em: 29 jul. 2026.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_162"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_163",
+    "content": "2. OWASP FOUNDATION. Security by Design Principles. OWASP Foundation Wiki. Disponível em:\nhttps://wiki.owasp.org/index.php/Security_by_Design_Principles. Acesso em: 02 set. 2026.\n3. OWASP DEVELOPER GUIDE. Secure-By-Design Framework. Draft Version 0.5.0. OWASP\nFoundation, 2025. Disponível em: https://devguide.owasp.org/. Acesso em: 02 set. 2026.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_163"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_164",
+    "content": "4. CAVOUKIAN, Ann. Privacy by Design: the 7 foundational principles. Toronto: Information and\nPrivacy Commissioner of Ontario, 2011. Disponível em:\nhttps://student.cs.uwaterloo.ca/~cs492/papers/7foundationalprinciples_longer.pdf. Acesso em:\n29 jul. 2026.\n5. BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD).",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_164"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_165",
+    "content": "Diário Oficial da União: seção 1, Brasília, DF, ano 155, n. 157, p. 59, 15 ago. 2018. Disponível em:\nhttps://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm. Acesso em: 20 jul.\n2026.\n6. OPEN WORLDWIDE APPLICATION SECURITY PROJECT (OWASP). Principles of security. In: OWASP\nDeveloper Guide. [S. l.]: OWASP Foundation. Disponível em: https://devguide.owasp.org/en/02-",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_165"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_166",
+    "content": "foundations/03-security-principles/. Acesso em: 02 set. 2026.\n7. CISA. Shifting the Balance of Cybersecurity Risk: Principles and Approaches for Secure by Design\nand Default, version 1.0. Cybersecurity and Infrastructure Security Agency. Disponível em:\nhttps://www.cisa.gov/securebydesign. Acesso em: 27 ago. 2026.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_166"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_167",
+    "content": "8. BRASIL. Gabinete de Segurança Institucional da Presidência da República (GSI/PR). Glossário de\nSegurança da Informação. Disponível em: <https://www.gov.br/gsi/pt-br/seguranca-da-\ninformacao-e-cibernetica/glossario-de-seguranca-da-informacao-1>. Acesso em: 1 set. 2026.\n9. EUROPEAN UNION AGENCY FOR CYBERSECURITY (ENISA). ENISA Secure by Design and Default",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_167"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_168",
+    "content": "Playbook, version 1.0. Atenas: ENISA, 2026.\n10. BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. Secretaria de Governo Digital.\nGuia do Framework de Privacidade e Segurança da Informação: PPSI 2.0. Versão 1.2. Brasília, DF:\nMGI/SGD, 11 jun. 2026. Disponível em: https://www.gov.br/governodigital/pt-br/privacidade-e-",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_168"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_169",
+    "content": "seguranca/ppsi-2.0/arquivos/guiafwppsi2-0-v1-2-11062026.pdf. Acesso em: 21 out. 2026.\n11. NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. NIST SP 800-53, Revision 5: Security\nand Privacy Controls for Information Systems and Organizations. Gaithersburg, MD: NIST, 2020.\nDOI: https://doi.org/10.6028/NIST.SP.800-53r5.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_169"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_170",
+    "content": "DOI: https://doi.org/10.6028/NIST.SP.800-53r5.\n12. ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR ISO/IEC 27002:2022: Segurança da\ninformação, segurança cibernética e proteção à privacidade — Controles de segurança da\ninformação. Rio de Janeiro: ABNT, 2022.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\n26",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_170"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_171",
+    "content": "26\n13. CENTER FOR INTERNET SECURITY. CIS Critical Security Controls Guide, version 8.1.2. East\nGreenbush, NY: CIS, 2025.\n14. NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. NIST SP 800-218: Secure Software\nDevelopment Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of\nSoftware Vulnerabilities. Gaithersburg, MD: NIST, 2022.",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_171"
+    }
+  },
+  {
+    "id": "guia_gov.pdf_chunk_172",
+    "content": "15. AMERICAN SOCIETY FOR QUALITY. PDCA Cycle: What is the Plan-Do-Check-Act Cycle?\nMilwaukee: ASQ. Disponível em: https://asq.org/quality-resources/pdca-cycle. Acesso em: 21 out.\n2026.\nGuia sobre Segurança da Informação desde a Concepção e por Padrão\nDúvida?\nEntre em contato\nconosco\nSítio do PPSI:\nPPSI 2.0 — Governo Digital",
+    "metadata": {
+      "title": "guia_gov.pdf",
+      "source_doc": "guia_gov.pdf",
+      "id": "guia_gov.pdf_chunk_172"
+    }
+  }
+]

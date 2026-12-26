@@ -16,7 +16,8 @@ chromadb==0.4.22
 # Chunking libraries
 langchain==0.1.0
 spacy==3.7.2
-
+pdfplumber
+langchain-text-splitters
 # VSCode/rootline environment
 # mcp
 # uv

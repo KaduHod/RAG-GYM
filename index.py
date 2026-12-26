@@ -16,11 +16,12 @@ from negacao import build_chroma_filters
 
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
-MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+#MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+MODEL_NAME = "cnmoro/portuguese-multilingual-e5-small"
 
-COLLECTION = "movekit"
+COLLECTION = "gov_seguranca_informacao"
 
-DOC_PATH = "movekit/movekit.documents.json"
+DOC_PATH = "gov_seguranca_informacao/gov_docs_para_embedding.json"
 
 model = SentenceTransformer(
     MODEL_NAME,
@@ -36,8 +37,11 @@ def read_json(file_path):
 # SECTION 2: VECTOR DATABASE SETUP
 # ========================================
 
-def setup_vector_database(model):
+def setup_vector_database(model, limpar_base=False):
     client = chromadb.PersistentClient(path="./chroma_db")
+    if limpar_base:
+        client.delete_collection(COLLECTION)
+
     collection = client.get_or_create_collection(COLLECTION)
     if collection.count() != 0:
         return collection
@@ -112,26 +116,26 @@ def search_vector_database(collection, query_embedding, top_k: int = 3, where_do
 
     return search_results
 
-def run_complete_rag_pipeline(query: str, model):
+def run_complete_rag_pipeline(query: str, model, limpar_base=False):
     collection = setup_vector_database(model)
 
     query_embedding = process_user_query(query, model)
 
     filters = build_chroma_filters(query)
     if filters["has_negation"]:
-        top_k = 10
+        top_k = 10*2
     else:
-        top_k = 4
+        top_k = 4*2
 
     search_results = search_vector_database(collection, query_embedding, top_k, filters['where_document'])
 
     return search_results
 
-# ========================================
-# MAIN EXECUTION
-# ========================================
-
 if __name__ == "__main__":
+    limpar = "limpar_base=1" in sys.argv or (
+        len(sys.argv) > 1 and sys.argv[1] == "limpar_base=1"
+    )
+    print(limpar)
     while True:
         query = input("Qual a sua pesquisa? (ou 'sair' para encerrar): ")
 
@@ -139,8 +143,9 @@ if __name__ == "__main__":
             print("Encerrando...")
             break
 
-        resultados = run_complete_rag_pipeline(query, model)
+        resultados = run_complete_rag_pipeline(query, model, limpar)
         for result in resultados:
-            print(result['metadata']['exercise_name'])
+            print(result['metadata']['id'])
+            print(result['content'])
             print(result['similarity'])
             print()
